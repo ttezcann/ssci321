@@ -2,7 +2,7 @@
 
 
 # Refresh data and packages -----------------------------------------------
-source(url("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/attachments/data/0-packages-data.R"))
+source(url("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/data/0-packages-data.R"))
 
 # Frequency table (for categorical variables ------------------------------
 frq(gss$finalter, out = "v")

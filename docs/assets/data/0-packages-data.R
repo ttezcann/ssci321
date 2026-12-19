@@ -13,7 +13,7 @@ message("Package already installed: ", pkg)}
 
 ## Load GSS data -----------------------------------------------------------
 temp <- tempfile(fileext = ".dta")
-download.file("https://github.com/ttezcann/ssric-reg/raw/refs/heads/main/docs/assets/attachments/data/gss.dta", temp, mode = "wb")
+download.file("https://github.com/ttezcann/ssric-reg/raw/refs/heads/main/docs/assets/data/gss.dta", temp, mode = "wb")
 gss <- haven::read_dta(temp)
 unlink(temp)
 rm(temp)
@@ -26,8 +26,8 @@ if (set_course_editor_prefs &&
     rstudioapi::isAvailable()) {
   try(rstudioapi::writeRStudioPreference("reindent_on_paste", FALSE), silent = TRUE)
 }
-source(url("https://raw.githubusercontent.com/ttezcann/ssric-reg/refs/heads/main/docs/assets/attachments/data/0-rhelpers.R")) 
-source(url("https://raw.githubusercontent.com/ttezcann/ssric-reg/refs/heads/main/docs/assets/attachments/data/0-rgss-relabel.R")) 
+source(url("https://raw.githubusercontent.com/ttezcann/ssric-reg/refs/heads/main/docs/assets/data/0-rhelpers.R")) 
+source(url("https://raw.githubusercontent.com/ttezcann/ssric-reg/refs/heads/main/docs/assets/data/0-rgss-relabel.R")) 
 }))))
 
 invisible(gc())

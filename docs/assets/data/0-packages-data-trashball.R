@@ -1,6 +1,6 @@
 # Load TRASHBALL data----
 temp <- tempfile(fileext = ".dta")
-download.file("https://github.com/ttezcann/ssric-reg/raw/refs/heads/main/docs/assets/attachments/data/trashball.dta", temp, mode = "wb")
+download.file("https://github.com/ttezcann/ssric-reg/raw/refs/heads/main/docs/assets/data/trashball.dta", temp, mode = "wb")
 trashball <- haven::read_dta(temp)
 
 
@@ -25,5 +25,5 @@ if (set_course_editor_prefs &&
     rstudioapi::isAvailable()) {
   try(rstudioapi::writeRStudioPreference("reindent_on_paste", FALSE), silent = TRUE)
 }
-source(url("https://raw.githubusercontent.com/ttezcann/ssric-reg/refs/heads/main/docs/assets/attachments/data/0-rhelpers.R"))
+source(url("https://raw.githubusercontent.com/ttezcann/ssric-reg/refs/heads/main/docs/assets/data/0-rhelpers.R"))
 }))))

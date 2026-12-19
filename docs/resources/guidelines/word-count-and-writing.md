@@ -21,7 +21,7 @@ tags:
 2. Click "Tools."
 3. Click "Word count."
 4. See the word count for the highlighted response.
-    - ![Alt text](../../assets/attachments/resources/guidelines/word-count-and-writing/word-count.png)
+    - ![Alt text](../../assets/resources/guidelines/word-count-and-writing/word-count.png)
 
 # General policies about writing
 - My primary focus is always on the quality of your critical thinking, the depth of your analysis, and the originality of your ideas as demonstrated in your writing. 

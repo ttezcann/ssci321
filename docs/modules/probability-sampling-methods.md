@@ -70,7 +70,7 @@ tags:
 ## [[Systematic random sampling]]
 - Systematic random sampling is same as simple random sampling, except:
     - Choosing individuals from a random starting point, and choosing every nth individual (e.g., every 3rd individual).
-        - ![A row of twelve numbered person icons labeled 1 through 12 is shown across the top. Four of these—numbers 2, 5, 8, and 11—are highlighted with boxes. Curved arrows point downward from the highlighted individuals to a smaller row below, which shows only the four selected person icons labeled 2, 5, 8, and 11, illustrating a selection or sampling of specific individuals from a larger group.](../assets/attachments/modules/probability-sampling-methods/systematic-sampling.png){width="600"}
+        - ![A row of twelve numbered person icons labeled 1 through 12 is shown across the top. Four of these—numbers 2, 5, 8, and 11—are highlighted with boxes. Curved arrows point downward from the highlighted individuals to a smaller row below, which shows only the four selected person icons labeled 2, 5, 8, and 11, illustrating a selection or sampling of specific individuals from a larger group.](../assets/modules/probability-sampling-methods/systematic-sampling.png){width="600"}
 - There are **five steps** in selecting a systematic random sample:
     1. Determine population size (e.g. 100).
     2. Determine sample size required (e.g. 20). 
@@ -150,7 +150,7 @@ tags:
           | 3     | Households within selected blocks      | Households              |
           | 4     | Individuals within selected households | Individuals             |
     - The image (from De Vaus, 2014) illustrates this progression: city → districts → blocks → households → individuals.
-        - ![A](../assets/attachments/modules/probability-sampling-methods/multistage.png){width="600"}
+        - ![A](../assets/modules/probability-sampling-methods/multistage.png){width="600"}
 
 <!-- slide-break -->
 # [[Factors affecting sampling]]

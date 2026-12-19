@@ -1,7 +1,7 @@
 ### Dummy variables ###
 
 # Refresh data and packages -----------------------------------------------
-source(url("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/attachments/data/0-packages-data.R"))
+source(url("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/data/0-packages-data.R"))
 
 
 # Dummy variable example --------------------------------------------------
@@ -55,7 +55,7 @@ ifelse(gss$sei10 <= 40, 1, 0,
 label = "Having low socio-economic status")
 
 gss$moderateses <- 
-ifelse(gss$sei10 >= 40 & gss$sei10 <= 75, 1, 0,
+ifelse(gss$sei10 >= 41 & gss$sei10 <= 75, 1, 0,
 label = "Having moderate socio-economic status")
 
 gss$highses <- 
@@ -194,7 +194,7 @@ label = "Being dissatisfied with work")
 #### 4.1) -----------------------------------------------------------------
 descr(gss$variable_here, out = "v", show = "short")
 
-descr(gss$conrinc, out = "v", show = "short")
+descr(gss$coninc, out = "v", show = "short")
 
 
 #### 4.2) -----------------------------------------------------------------
@@ -207,20 +207,20 @@ ifelse(gss$orig_var >= lowest_value & gss$orig_var <= highest_value, 1, 0,
 label = "Dummy variable's variable label")
 
 gss$dummyvar3 <- 
-ifelse(gss$orig_var => value, 1, 0,
+ifelse(gss$orig_var >= value, 1, 0,
 label = "Dummy variable's variable label")
 
 
 gss$lowfamincome <- 
-ifelse(gss$conrinc <= 30000, 1, 0,
+ifelse(gss$coninc <= 30000, 1, 0,
 label = "Having low family income")
 
 gss$mediumfamincome <- 
-ifelse(gss$conrinc >= 30001 & gss$conrinc <= 70000, 1, 0,
+ifelse(gss$coninc >= 30001 & gss$coninc <= 70000, 1, 0,
 label = "Having medium family income")
 
 gss$highfamincome <- 
-ifelse(gss$conrinc >=70001, 1, 0,
+ifelse(gss$coninc >=70001, 1, 0,
 label = "Having high family income")
 
 ### 5) --------------------------------------------------------------------

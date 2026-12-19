@@ -14,7 +14,7 @@ tags:
 
 ## [[Site graph]]
 
-- ![Four-panel sequence showing how to browse the site graph: select a concept, open its pane with concept graph and path, hold Shift to highlight its connections, then click a connection to open where two concepts are mentioned together.](../../assets/attachments/resources/site-guide/graphs/site-graph-pane.png)
+- ![Four-panel sequence showing how to browse the site graph: select a concept, open its pane with concept graph and path, hold Shift to highlight its connections, then click a connection to open where two concepts are mentioned together.](../../assets/resources/site-guide/graphs/site-graph-pane.png)
     1. The default view. The user clicks on "standardized coefficient".
     2. The pane opens with:
         1. "Standardized coefficient" [[concept graph]].
@@ -28,7 +28,7 @@ tags:
 
 ## [[Page graph]]
 
-- ![Four-panel sequence showing how to browse a page graph: open the page graph, select “binary,” view its concept pane and path, hold Shift to highlight connections, then click a connection to open the related context.](../../assets/attachments/resources/site-guide/graphs/page-graph-pane.png)
+- ![Four-panel sequence showing how to browse a page graph: open the page graph, select “binary,” view its concept pane and path, hold Shift to highlight connections, then click a connection to open the related context.](../../assets/resources/site-guide/graphs/page-graph-pane.png)
     1. The user opens a page, which shows the page graph preview at the top right corner.
         1. The user clicks that graph and clicks on "binary."
     2. The pane opens with:
@@ -42,7 +42,7 @@ tags:
 
 ## [[Concept graph]]
 
-- ![Four-panel sequence showing how to browse a concept graph: open the “categorical” concept pane, expand its concept graph, choose “See it in site graph,” then highlight connections for another concept such as “continuous.”](../../assets/attachments/resources/site-guide/graphs/concept-graph-pane.png)
+- ![Four-panel sequence showing how to browse a concept graph: open the “categorical” concept pane, expand its concept graph, choose “See it in site graph,” then highlight connections for another concept such as “continuous.”](../../assets/resources/site-guide/graphs/concept-graph-pane.png)
     1. The user clicks on "categorical" on a page, graph, pane, or glossary. The pane opens with:
         1. "Categorical" [[concept graph]].
         2. Its [[path]], showing the five pages mentions this concept.

@@ -12,7 +12,7 @@ tags:
     2. Concepts and indicators (regular lecture)
 
 - Each lecture is accompanied by an assignment (indented items are assignments associated with the specific lecture above):
-    - ![Alt text](../../assets/attachments/resources/guidelines/structure-and-duu-dates/content-assignments.png)
+    - ![Alt text](../../assets/resources/guidelines/structure-and-duu-dates/content-assignments.png)
 ## Lecture content
 - When you click on the lecture links, you will see the:
     - Assignment,
@@ -20,7 +20,7 @@ tags:
     - Reading, and
     - The lecture content.
     - **Note**: Lab lectures start with R Script file code that you will run on your RStudio session.
-        - ![Alt text](../../assets/attachments/resources/guidelines/structure-and-duu-dates/lecture-view.png)
+        - ![Alt text](../../assets/resources/guidelines/structure-and-duu-dates/lecture-view.png)
 
 # [[Due dates]]
 1. The Modules page show each assignment's due date.
@@ -32,4 +32,4 @@ tags:
     4. If submitted by Sep 20 - 11:59:00pm, the maximum grade could be 85 (3 days late; 15% deduction).
     5. If submitted by Sep 21 - 11:59:00pm, the maximum grade could be 80 (4 days late; 20% deduction).
     6. Then the submission window closes. Not possible to submit this assignment.
-        - ![Alt text](../../assets/attachments/resources/guidelines/structure-and-duu-dates/due-dates.png)
+        - ![Alt text](../../assets/resources/guidelines/structure-and-duu-dates/due-dates.png)

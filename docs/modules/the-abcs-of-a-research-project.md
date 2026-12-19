@@ -138,12 +138,12 @@ tags:
     - Instead, the data itself guided you to a new potential study: “How quitting social media affects attention span.”
     - **Data**:
         - !!! quote "Reddit"
-            - ![Alt text](../assets/attachments/modules/the-abcs-of-a-research-project/secondary-data-reddit.png)
+            - ![Alt text](../assets/modules/the-abcs-of-a-research-project/secondary-data-reddit.png)
 - **(2)** You downloaded an existing survey dataset (quantitative research) collected from 4,394 people. Although the survey included a question about “the frequency of social media use,” it lacked a question about “attention span.”
     - Consequently, you decided to investigate a different potential relationship: “How the frequency of social media use affects political interest.”
     - **Data**:
         - !!! quote "Existing survey"
-            - ![Alt text](../assets/attachments/modules/the-abcs-of-a-research-project/secondary-data-survey.png)
+            - ![Alt text](../assets/modules/the-abcs-of-a-research-project/secondary-data-survey.png)
                 - |   id | Q7 | Q12 |
                   | ---: | -: | --: |
                   |    1 |  1 |   1 |

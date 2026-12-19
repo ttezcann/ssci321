@@ -18,11 +18,11 @@ tags:
 # Assignment instructions
 ## Create a free RStudio Cloud account
 ### RStudio website
-- ![Posit Cloud pricing page with the “Free” plan selected (label 1). The page shows features of the free tier and a large “Sign Up” button highlighted (label 2) for creating an account.](../../assets/attachments/resources/getting-ready/rstudio-install/rstudio-signup.png){width="600"} 
+- ![Posit Cloud pricing page with the “Free” plan selected (label 1). The page shows features of the free tier and a large “Sign Up” button highlighted (label 2) for creating an account.](../../assets/resources/getting-ready/rstudio-install/rstudio-signup.png){width="600"} 
     1. Go to [RStudio website](https://posit.cloud/plans/free) and choose “Free.”
     2. Click "Sign up."
 ### Email address and a password
-- ![Sign-up form with labeled fields: (1) email input box, (2) password input box, and (3) a “Sign up” button below for creating an account.](../../assets/attachments/resources/getting-ready/rstudio-install/email-password.png){width="400"}
+- ![Sign-up form with labeled fields: (1) email input box, (2) password input box, and (3) a “Sign up” button below for creating an account.](../../assets/resources/getting-ready/rstudio-install/email-password.png){width="400"}
     1. Put your email address
     2. Put a password (at least 10 characters). You will share your password with me, so note it somewhere down. As you see I will have access to your password. That's why you should not use this password somewhere else. You must:
         1. Use upper and lower case letters
@@ -36,7 +36,7 @@ tags:
 2. You will be directed to [RStudio website](https://posit.cloud). If not, click on the link.
 
 ### New project (RStudio labs)
-- ![Posit Cloud workspace screen showing steps to create a project: (1) click “New Project,” (2) select “New RStudio Project” from the dropdown, and (3) the RStudio interface opens below in the workspace.](../../assets/attachments/resources/getting-ready/rstudio-install/newproject.png){width="700"}
+- ![Posit Cloud workspace screen showing steps to create a project: (1) click “New Project,” (2) select “New RStudio Project” from the dropdown, and (3) the RStudio interface opens below in the workspace.](../../assets/resources/getting-ready/rstudio-install/newproject.png){width="700"}
     1. Click "New Project."
     2. Choose "New RStudio Project." 
         1. You will wait 10-15 second while RStudio deploys the project. If it takes longer, refresh your page.
@@ -50,15 +50,15 @@ tags:
 ### R Script file code { data-readaloud-exclude }
 - :lucide-clipboard-copy: [[Copy the code]] below ➜ Paste into [[RStudio console]] ➜ Hit ++enter++  
     - ```r
-    source(url("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/attachments/data/0-packages-data.R")); 
-    (function(f="00-install-packages.R"){if(!file.exists(f)){download.file("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/attachments/data/00-install-packages.R",f,mode="wb");file.edit(f)}else{download.file("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/attachments/data/00-install-packages.R",gsub(".R","-original.R",f),mode="wb");file.edit(gsub(".R","-original.R",f))}})()
+    source(url("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/data/0-packages-data.R")); 
+    (function(f="00-install-packages.R"){if(!file.exists(f)){download.file("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/data/00-install-packages.R",f,mode="wb");file.edit(f)}else{download.file("https://raw.githubusercontent.com/ttezcann/ssci321/refs/heads/main/docs/assets/data/00-install-packages.R",gsub(".R","-original.R",f),mode="wb");file.edit(gsub(".R","-original.R",f))}})()
     ```
         1. On the right side of the code box above, you will see a copy sign :lucide-clipboard-copy:. Click it to copy the code.
         2. Paste it into RStudio console, and click enter.
-            - ![Paste it into RStudio console, and click enter.](../../assets/attachments/resources/getting-ready/rstudio-install/paste-the-code.png)
+            - ![Paste it into RStudio console, and click enter.](../../assets/resources/getting-ready/rstudio-install/paste-the-code.png)
 
 ## [[Wait]]
-- ![RStudio shows the downloaded script file open in the upper-left pane. The Environment pane confirms that the dataset gss is loaded, and the Console shows the file was downloaded successfully.](../../assets/attachments/resources/getting-ready/rstudio-install/wait.png){width="800"}
+- ![RStudio shows the downloaded script file open in the upper-left pane. The Environment pane confirms that the dataset gss is loaded, and the Console shows the file was downloaded successfully.](../../assets/resources/getting-ready/rstudio-install/wait.png){width="800"}
     1. You will see a ⛔ **STOP** ⛔ sign.
     2. Codes are running in the console. You should wait until the ⛔ **STOP** ⛔ sign disappears and no more code is running.
     3. Just wait, DO NOT click the ⛔ **STOP** ⛔ sign.
@@ -73,4 +73,4 @@ tags:
 - There are two questions:
     1. Paste your email address and the new password.
     2. Upload the [[screenshot]] showing your RStudio view with "gss". Your screenshot should look like the image above.
-        - ![Canvas submission](../../assets/attachments/resources/getting-ready/rstudio-install/canvas.png)
+        - ![Canvas submission](../../assets/resources/getting-ready/rstudio-install/canvas.png)

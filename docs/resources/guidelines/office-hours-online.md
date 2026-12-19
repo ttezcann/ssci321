@@ -25,7 +25,7 @@ tags:
   | 8 | Wednesday | 4:15 - 4:30 pm (Zoom) |
 
 # Cancelling a meeting
-- ![Alt text](../../assets/attachments/resources/guidelines/office-hours/cancelling-meeting.png)
+- ![Alt text](../../assets/resources/guidelines/office-hours/cancelling-meeting.png)
     1. Check your inbox: You received an email for the appointment. Click "Cancel appointment."
     2. Click "Cancel your appointment."
     3. Click "Confirm."

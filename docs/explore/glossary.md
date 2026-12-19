@@ -42,6 +42,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="appointment" aria-haspopup="true">appointment</button></strong> — *1 page*  
 [Office hours](resources/guidelines/office-hours/)
 
+<strong><button type="button" class="wikilink" data-keyword="argumentative interaction" aria-haspopup="true">argumentative interaction</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
+
 ## B
 
 <strong><button type="button" class="wikilink" data-keyword="bad variables, good variables" aria-haspopup="true">bad variables, good variables</button></strong> — *1 page*  
@@ -100,6 +103,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="comparison dummy variable" aria-haspopup="true">comparison dummy variable</button></strong> — *1 page*  
 [12. Dummy variables](modules/12.-dummy-variables/)
 
+<strong><button type="button" class="wikilink" data-keyword="complementary interaction" aria-haspopup="true">complementary interaction</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="complex questions" aria-haspopup="true">complex questions</button></strong> — *1 page*  
 [Survey questions](modules/survey-questions/)
 
@@ -118,8 +124,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="confidence interval" aria-haspopup="true">confidence interval</button></strong> — *1 page*  
 [Probability sampling methods](modules/probability-sampling-methods/)
 
-<strong><button type="button" class="wikilink" data-keyword="confidentiality" aria-haspopup="true">confidentiality</button></strong> — *1 page*  
-[Research ethics](modules/research-ethics/)
+<strong><button type="button" class="wikilink" data-keyword="confidentiality" aria-haspopup="true">confidentiality</button></strong> — *2 pages*  
+[Research ethics](modules/research-ethics/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="confounding variable" aria-haspopup="true">confounding variable</button></strong> — *2 pages*  
 [10. Correlation analysis](modules/10.-correlation-analysis/) · [11. Linear regression basics](modules/11.-linear-regression-basics/)
@@ -251,11 +257,11 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="empirical social research" aria-haspopup="true">empirical social research</button></strong> — *1 page*  
 [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
 
-<strong><button type="button" class="wikilink" data-keyword="ethical research" aria-haspopup="true">ethical research</button></strong> — *1 page*  
-[Research ethics](modules/research-ethics/)
+<strong><button type="button" class="wikilink" data-keyword="ethical research" aria-haspopup="true">ethical research</button></strong> — *2 pages*  
+[Research ethics](modules/research-ethics/) · [Focus groups](modules/focus-groups/)
 
-<strong><button type="button" class="wikilink" data-keyword="ethnographic research" aria-haspopup="true">ethnographic research</button></strong> — *1 page*  
-[Social research: why and how](modules/social-research-why-and-how/)
+<strong><button type="button" class="wikilink" data-keyword="ethnographic research" aria-haspopup="true">ethnographic research</button></strong> — *2 pages*  
+[Social research: why and how](modules/social-research-why-and-how/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="exhaustive" aria-haspopup="true">exhaustive</button></strong> — *1 page*  
 [Survey questions](modules/survey-questions/)
@@ -298,6 +304,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="flexibility day" aria-haspopup="true">flexibility day</button></strong> — *1 page*  
 [Structure and due dates](resources/guidelines/structure-and-due-dates/)
 
+<strong><button type="button" class="wikilink" data-keyword="focus group" aria-haspopup="true">focus group</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="frequency table" aria-haspopup="true">frequency table</button></strong> — *3 pages*  
 [03. Descriptive statistics](modules/03.-descriptive-statistics/) · [04. Recoding variables](modules/04.-recoding-variables/) · [15. Regression assumptions and diagnostics](modules/15.-regression-assumptions-diagnostics/)
 
@@ -314,6 +323,15 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="graphs" aria-haspopup="true">graphs</button></strong> — *1 page*  
 [Graphs](resources/site-guide/graphs/)
+
+<strong><button type="button" class="wikilink" data-keyword="group interaction" aria-haspopup="true">group interaction</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="grouped bar graph" aria-haspopup="true">grouped bar graph</button></strong> — *1 page*  
+[09. Visualization](modules/09.-visualization/)
+
+<strong><button type="button" class="wikilink" data-keyword="groupthink" aria-haspopup="true">groupthink</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="gss" aria-haspopup="true">gss</button></strong> — *1 page*  
 [01. Introduction to RStudio](modules/01.-introduction-to-rstudio/)
@@ -367,8 +385,8 @@ Click any keyword to see every occurrence with full context.
 
 ## I
 
-<strong><button type="button" class="wikilink" data-keyword="in-depth interview" aria-haspopup="true">in-depth interview</button></strong> — *1 page*  
-[Social research: why and how](modules/social-research-why-and-how/)
+<strong><button type="button" class="wikilink" data-keyword="in-depth interview" aria-haspopup="true">in-depth interview</button></strong> — *2 pages*  
+[Social research: why and how](modules/social-research-why-and-how/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="in-person meeting" aria-haspopup="true">in-person meeting</button></strong> — *1 page*  
 [Office hours](resources/guidelines/office-hours/)
@@ -382,8 +400,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="individualistic perspective" aria-haspopup="true">individualistic perspective</button></strong> — *1 page*  
 [Sociology of poverty](modules/sociology-of-poverty/)
 
-<strong><button type="button" class="wikilink" data-keyword="informed consent" aria-haspopup="true">informed consent</button></strong> — *1 page*  
-[Research ethics](modules/research-ethics/)
+<strong><button type="button" class="wikilink" data-keyword="informed consent" aria-haspopup="true">informed consent</button></strong> — *2 pages*  
+[Research ethics](modules/research-ethics/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="institutional review board" aria-haspopup="true">institutional review board</button></strong> — *1 page*  
 [Research ethics](modules/research-ethics/)
@@ -466,6 +484,15 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="moderate correlation" aria-haspopup="true">moderate correlation</button></strong> — *1 page*  
 [10. Correlation analysis](modules/10.-correlation-analysis/)
 
+<strong><button type="button" class="wikilink" data-keyword="moderator" aria-haspopup="true">moderator</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="moderator guide" aria-haspopup="true">moderator guide</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="moderator involvement" aria-haspopup="true">moderator involvement</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="mouse shortcuts" aria-haspopup="true">mouse shortcuts</button></strong> — *1 page*  
 [02. Introduction to data and scripting](modules/02.-introduction-to-data-and-scripting/)
 
@@ -482,6 +509,9 @@ Click any keyword to see every occurrence with full context.
 [Survey questions](modules/survey-questions/)
 
 ## N
+
+<strong><button type="button" class="wikilink" data-keyword="natural groups" aria-haspopup="true">natural groups</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="negative correlation" aria-haspopup="true">negative correlation</button></strong> — *1 page*  
 [10. Correlation analysis](modules/10.-correlation-analysis/)
@@ -516,6 +546,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="normative social research" aria-haspopup="true">normative social research</button></strong> — *1 page*  
 [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
 
+<strong><button type="button" class="wikilink" data-keyword="null hypothesis" aria-haspopup="true">null hypothesis</button></strong> — *1 page*  
+[10. Correlation analysis](modules/10.-correlation-analysis/)
+
 ## O
 
 <strong><button type="button" class="wikilink" data-keyword="obtain a range of definitions" aria-haspopup="true">obtain a range of definitions</button></strong> — *1 page*  
@@ -536,8 +569,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="online surveys" aria-haspopup="true">online surveys</button></strong> — *1 page*  
 [Survey modes](modules/survey-modes/)
 
-<strong><button type="button" class="wikilink" data-keyword="open-ended questions" aria-haspopup="true">open-ended questions</button></strong> — *2 pages*  
-[Introduction to survey methodology](modules/introduction-to-survey-methodology/) · [Survey questions](modules/survey-questions/)
+<strong><button type="button" class="wikilink" data-keyword="open-ended questions" aria-haspopup="true">open-ended questions</button></strong> — *3 pages*  
+[Introduction to survey methodology](modules/introduction-to-survey-methodology/) · [Survey questions](modules/survey-questions/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="ordered" aria-haspopup="true">ordered</button></strong> — *1 page*  
 [Survey questions](modules/survey-questions/)
@@ -553,8 +586,8 @@ Click any keyword to see every occurrence with full context.
 
 ## P
 
-<strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong> — *5 pages*  
-[06. Chi-square analysis](modules/06.-chi-square-analysis/) · [07. T-test analysis](modules/07.-t-test-analysis/) · [10. Correlation analysis](modules/10.-correlation-analysis/) · [11. Linear regression basics](modules/11.-linear-regression-basics/) · [13. Logistic regression basics](modules/13.-logistic-regression-basics/)
+<strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong> — *7 pages*  
+[06. Chi-square analysis](modules/06.-chi-square-analysis/) · [07. T-test analysis](modules/07.-t-test-analysis/) · [10. Correlation analysis](modules/10.-correlation-analysis/) · [11. Linear regression basics](modules/11.-linear-regression-basics/) · [12. Dummy variables](modules/12.-dummy-variables/) · [13. Logistic regression basics](modules/13.-logistic-regression-basics/) · [14. Modeling exercises](modules/14.-modeling-exercises/)
 
 <strong><button type="button" class="wikilink" data-keyword="page graph" aria-haspopup="true">page graph</button></strong> — *1 page*  
 [Graphs](resources/site-guide/graphs/)
@@ -622,19 +655,19 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="private funders" aria-haspopup="true">private funders</button></strong> — *1 page*  
 [Research ethics](modules/research-ethics/)
 
-<strong><button type="button" class="wikilink" data-keyword="probability sampling" aria-haspopup="true">probability sampling</button></strong> — *2 pages*  
-[Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Probability sampling methods](modules/probability-sampling-methods/)
+<strong><button type="button" class="wikilink" data-keyword="probability sampling" aria-haspopup="true">probability sampling</button></strong> — *3 pages*  
+[Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Probability sampling methods](modules/probability-sampling-methods/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="processing error" aria-haspopup="true">processing error</button></strong> — *1 page*  
 [Survey modes](modules/survey-modes/)
 
-<strong><button type="button" class="wikilink" data-keyword="purposive sampling" aria-haspopup="true">purposive sampling</button></strong> — *1 page*  
-[Non-probability sampling methods](modules/nonprobability-sampling-methods/)
+<strong><button type="button" class="wikilink" data-keyword="purposive sampling" aria-haspopup="true">purposive sampling</button></strong> — *2 pages*  
+[Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Focus groups](modules/focus-groups/)
 
 ## Q
 
-<strong><button type="button" class="wikilink" data-keyword="qualitative research" aria-haspopup="true">qualitative research</button></strong> — *2 pages*  
-[Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
+<strong><button type="button" class="wikilink" data-keyword="qualitative research" aria-haspopup="true">qualitative research</button></strong> — *3 pages*  
+[Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="quantitative research" aria-haspopup="true">quantitative research</button></strong> — *2 pages*  
 [Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
@@ -817,11 +850,14 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="site graph" aria-haspopup="true">site graph</button></strong> — *1 page*  
 [Graphs](resources/site-guide/graphs/)
 
-<strong><button type="button" class="wikilink" data-keyword="snowball sampling" aria-haspopup="true">snowball sampling</button></strong> — *1 page*  
-[Non-probability sampling methods](modules/nonprobability-sampling-methods/)
+<strong><button type="button" class="wikilink" data-keyword="size of focus groups" aria-haspopup="true">size of focus groups</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
 
-<strong><button type="button" class="wikilink" data-keyword="social desirability bias" aria-haspopup="true">social desirability bias</button></strong> — *1 page*  
-[Survey modes](modules/survey-modes/)
+<strong><button type="button" class="wikilink" data-keyword="snowball sampling" aria-haspopup="true">snowball sampling</button></strong> — *2 pages*  
+[Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="social desirability bias" aria-haspopup="true">social desirability bias</button></strong> — *2 pages*  
+[Survey modes](modules/survey-modes/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="social research" aria-haspopup="true">social research</button></strong> — *2 pages*  
 [Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
@@ -837,9 +873,6 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="specific questions" aria-haspopup="true">specific questions</button></strong> — *1 page*  
 [Survey questions](modules/survey-questions/)
-
-<strong><button type="button" class="wikilink" data-keyword="stacked bar graph by groups" aria-haspopup="true">stacked bar graph by groups</button></strong> — *1 page*  
-[09. Visualization](modules/09.-visualization/)
 
 <strong><button type="button" class="wikilink" data-keyword="stacked bar graph for multiple variables" aria-haspopup="true">stacked bar graph for multiple variables</button></strong> — *1 page*  
 [09. Visualization](modules/09.-visualization/)
@@ -865,6 +898,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="stratified random sampling" aria-haspopup="true">stratified random sampling</button></strong> — *1 page*  
 [Probability sampling methods](modules/probability-sampling-methods/)
 
+<strong><button type="button" class="wikilink" data-keyword="stratifying criteria" aria-haspopup="true">stratifying criteria</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="strength of correlation" aria-haspopup="true">strength of correlation</button></strong> — *1 page*  
 [10. Correlation analysis](modules/10.-correlation-analysis/)
 
@@ -874,8 +910,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="summary statistics" aria-haspopup="true">summary statistics</button></strong> — *1 page*  
 [03. Descriptive statistics](modules/03.-descriptive-statistics/)
 
-<strong><button type="button" class="wikilink" data-keyword="survey" aria-haspopup="true">survey</button></strong> — *2 pages*  
-[Social research: why and how](modules/social-research-why-and-how/) · [Introduction to survey methodology](modules/introduction-to-survey-methodology/)
+<strong><button type="button" class="wikilink" data-keyword="survey" aria-haspopup="true">survey</button></strong> — *3 pages*  
+[Social research: why and how](modules/social-research-why-and-how/) · [Introduction to survey methodology](modules/introduction-to-survey-methodology/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="survey errors" aria-haspopup="true">survey errors</button></strong> — *1 page*  
 [Survey modes](modules/survey-modes/)
@@ -883,8 +919,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="survey modes" aria-haspopup="true">survey modes</button></strong> — *1 page*  
 [Survey modes](modules/survey-modes/)
 
-<strong><button type="button" class="wikilink" data-keyword="survey questions" aria-haspopup="true">survey questions</button></strong> — *1 page*  
-[Survey questions](modules/survey-questions/)
+<strong><button type="button" class="wikilink" data-keyword="survey questions" aria-haspopup="true">survey questions</button></strong> — *2 pages*  
+[Survey questions](modules/survey-questions/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="survey terminology" aria-haspopup="true">survey terminology</button></strong> — *1 page*  
 [02. Introduction to data and scripting](modules/02.-introduction-to-data-and-scripting/)
@@ -923,6 +959,9 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="the “what about it” test" aria-haspopup="true">the “what about it” test</button></strong> — *1 page*  
 [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
+
+<strong><button type="button" class="wikilink" data-keyword="theoretical saturation" aria-haspopup="true">theoretical saturation</button></strong> — *1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="time and cost" aria-haspopup="true">time and cost</button></strong> — *1 page*  
 [Probability sampling methods](modules/probability-sampling-methods/)
@@ -1006,8 +1045,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="vif" aria-haspopup="true">vif</button></strong> — *1 page*  
 [15. Regression assumptions and diagnostics](modules/15.-regression-assumptions-diagnostics/)
 
-<strong><button type="button" class="wikilink" data-keyword="voluntary participation" aria-haspopup="true">voluntary participation</button></strong> — *1 page*  
-[Research ethics](modules/research-ethics/)
+<strong><button type="button" class="wikilink" data-keyword="voluntary participation" aria-haspopup="true">voluntary participation</button></strong> — *2 pages*  
+[Research ethics](modules/research-ethics/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="vulnerabilities of poor single-parent families" aria-haspopup="true">vulnerabilities of poor single-parent families</button></strong> — *1 page*  
 [Sociology of poverty](modules/sociology-of-poverty/)
@@ -1044,17 +1083,20 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong> — *24 mentions · 8 pages*  
 [The ABC’s of a research project](modules/the-abcs-of-a-research-project/) · [06. Chi-square analysis](modules/06.-chi-square-analysis/) · [07. T-test analysis](modules/07.-t-test-analysis/) · [09. Visualization](modules/09.-visualization/) · [11. Linear regression basics](modules/11.-linear-regression-basics/) · [12. Dummy variables](modules/12.-dummy-variables/) · [13. Logistic regression basics](modules/13.-logistic-regression-basics/) · [14. Modeling exercises](modules/14.-modeling-exercises/)
 
+<strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong> — *23 mentions · 7 pages*  
+[06. Chi-square analysis](modules/06.-chi-square-analysis/) · [07. T-test analysis](modules/07.-t-test-analysis/) · [10. Correlation analysis](modules/10.-correlation-analysis/) · [11. Linear regression basics](modules/11.-linear-regression-basics/) · [12. Dummy variables](modules/12.-dummy-variables/) · [13. Logistic regression basics](modules/13.-logistic-regression-basics/) · [14. Modeling exercises](modules/14.-modeling-exercises/)
+
 <strong><button type="button" class="wikilink" data-keyword="linear regression" aria-haspopup="true">linear regression</button></strong> — *20 mentions · 3 pages*  
 [11. Linear regression basics](modules/11.-linear-regression-basics/) · [12. Dummy variables](modules/12.-dummy-variables/) · [15. Regression assumptions and diagnostics](modules/15.-regression-assumptions-diagnostics/)
-
-<strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong> — *18 mentions · 5 pages*  
-[06. Chi-square analysis](modules/06.-chi-square-analysis/) · [07. T-test analysis](modules/07.-t-test-analysis/) · [10. Correlation analysis](modules/10.-correlation-analysis/) · [11. Linear regression basics](modules/11.-linear-regression-basics/) · [13. Logistic regression basics](modules/13.-logistic-regression-basics/)
 
 <strong><button type="button" class="wikilink" data-keyword="dummy variable" aria-haspopup="true">dummy variable</button></strong> — *15 mentions · 3 pages*  
 [12. Dummy variables](modules/12.-dummy-variables/) · [13. Logistic regression basics](modules/13.-logistic-regression-basics/) · [15. Regression assumptions and diagnostics](modules/15.-regression-assumptions-diagnostics/)
 
 <strong><button type="button" class="wikilink" data-keyword="frequency table" aria-haspopup="true">frequency table</button></strong> — *15 mentions · 3 pages*  
 [03. Descriptive statistics](modules/03.-descriptive-statistics/) · [04. Recoding variables](modules/04.-recoding-variables/) · [15. Regression assumptions and diagnostics](modules/15.-regression-assumptions-diagnostics/)
+
+<strong><button type="button" class="wikilink" data-keyword="scatterplot graph" aria-haspopup="true">scatterplot graph</button></strong> — *14 mentions · 1 page*  
+[10. Correlation analysis](modules/10.-correlation-analysis/)
 
 <strong><button type="button" class="wikilink" data-keyword="reversing values" aria-haspopup="true">reversing values</button></strong> — *13 mentions · 2 pages*  
 [04. Recoding variables](modules/04.-recoding-variables/) · [05. Computing variables](modules/05.-computing-variables/)
@@ -1075,9 +1117,6 @@ Click any keyword to see every occurrence with full context.
 [04. Recoding variables](modules/04.-recoding-variables/)
 
 <strong><button type="button" class="wikilink" data-keyword="correlation table" aria-haspopup="true">correlation table</button></strong> — *10 mentions · 1 page*  
-[10. Correlation analysis](modules/10.-correlation-analysis/)
-
-<strong><button type="button" class="wikilink" data-keyword="scatterplot graph" aria-haspopup="true">scatterplot graph</button></strong> — *10 mentions · 1 page*  
 [10. Correlation analysis](modules/10.-correlation-analysis/)
 
 <strong><button type="button" class="wikilink" data-keyword="scatterplot graph matrix" aria-haspopup="true">scatterplot graph matrix</button></strong> — *10 mentions · 2 pages*  
@@ -1104,6 +1143,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="homoscedasticity" aria-haspopup="true">homoscedasticity</button></strong> — *6 mentions · 1 page*  
 [15. Regression assumptions and diagnostics](modules/15.-regression-assumptions-diagnostics/)
 
+<strong><button type="button" class="wikilink" data-keyword="open-ended questions" aria-haspopup="true">open-ended questions</button></strong> — *6 mentions · 3 pages*  
+[Introduction to survey methodology](modules/introduction-to-survey-methodology/) · [Survey questions](modules/survey-questions/) · [Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="variable" aria-haspopup="true">variable</button></strong> — *6 mentions · 2 pages*  
 [The ABC’s of a research project](modules/the-abcs-of-a-research-project/) · [03. Descriptive statistics](modules/03.-descriptive-statistics/)
 
@@ -1124,9 +1166,6 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="literature review" aria-haspopup="true">literature review</button></strong> — *5 mentions · 2 pages*  
 [Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
-
-<strong><button type="button" class="wikilink" data-keyword="open-ended questions" aria-haspopup="true">open-ended questions</button></strong> — *5 mentions · 2 pages*  
-[Introduction to survey methodology](modules/introduction-to-survey-methodology/) · [Survey questions](modules/survey-questions/)
 
 <strong><button type="button" class="wikilink" data-keyword="primary data" aria-haspopup="true">primary data</button></strong> — *5 mentions · 2 pages*  
 [Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
@@ -1152,6 +1191,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="face-to-face surveys" aria-haspopup="true">face-to-face surveys</button></strong> — *4 mentions · 1 page*  
 [Survey modes](modules/survey-modes/)
 
+<strong><button type="button" class="wikilink" data-keyword="grouped bar graph" aria-haspopup="true">grouped bar graph</button></strong> — *4 mentions · 1 page*  
+[09. Visualization](modules/09.-visualization/)
+
 <strong><button type="button" class="wikilink" data-keyword="online surveys" aria-haspopup="true">online surveys</button></strong> — *4 mentions · 1 page*  
 [Survey modes](modules/survey-modes/)
 
@@ -1167,11 +1209,11 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="predictive modeling" aria-haspopup="true">predictive modeling</button></strong> — *4 mentions · 1 page*  
 [11. Linear regression basics](modules/11.-linear-regression-basics/)
 
+<strong><button type="button" class="wikilink" data-keyword="qualitative research" aria-haspopup="true">qualitative research</button></strong> — *4 mentions · 3 pages*  
+[Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/) · [Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="reliability" aria-haspopup="true">reliability</button></strong> — *4 mentions · 1 page*  
 [Concepts and indicators](modules/concepts-and-indicators/)
-
-<strong><button type="button" class="wikilink" data-keyword="stacked bar graph by groups" aria-haspopup="true">stacked bar graph by groups</button></strong> — *4 mentions · 1 page*  
-[09. Visualization](modules/09.-visualization/)
 
 <strong><button type="button" class="wikilink" data-keyword="stacked bar graph for multiple variables" aria-haspopup="true">stacked bar graph for multiple variables</button></strong> — *4 mentions · 1 page*  
 [09. Visualization](modules/09.-visualization/)
@@ -1179,14 +1221,17 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="statistical significance" aria-haspopup="true">statistical significance</button></strong> — *4 mentions · 2 pages*  
 [06. Chi-square analysis](modules/06.-chi-square-analysis/) · [07. T-test analysis](modules/07.-t-test-analysis/)
 
+<strong><button type="button" class="wikilink" data-keyword="survey" aria-haspopup="true">survey</button></strong> — *4 mentions · 3 pages*  
+[Social research: why and how](modules/social-research-why-and-how/) · [Introduction to survey methodology](modules/introduction-to-survey-methodology/) · [Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="telephone surveys" aria-haspopup="true">telephone surveys</button></strong> — *4 mentions · 1 page*  
 [Survey modes](modules/survey-modes/)
 
 <strong><button type="button" class="wikilink" data-keyword="validity" aria-haspopup="true">validity</button></strong> — *4 mentions · 1 page*  
 [Concepts and indicators](modules/concepts-and-indicators/)
 
-<strong><button type="button" class="wikilink" data-keyword="anonymity" aria-haspopup="true">anonymity</button></strong> — *3 mentions · 1 page*  
-[Research ethics](modules/research-ethics/)
+<strong><button type="button" class="wikilink" data-keyword="confidentiality" aria-haspopup="true">confidentiality</button></strong> — *3 mentions · 2 pages*  
+[Research ethics](modules/research-ethics/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="data creation" aria-haspopup="true">data creation</button></strong> — *3 mentions · 1 page*  
 [08. Probabilistic sampling](modules/08.-probabilistic-sampling/)
@@ -1194,14 +1239,23 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="empirical social research" aria-haspopup="true">empirical social research</button></strong> — *3 mentions · 1 page*  
 [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
 
+<strong><button type="button" class="wikilink" data-keyword="ethical research" aria-haspopup="true">ethical research</button></strong> — *3 mentions · 2 pages*  
+[Research ethics](modules/research-ethics/) · [Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="explanatory modeling" aria-haspopup="true">explanatory modeling</button></strong> — *3 mentions · 1 page*  
 [11. Linear regression basics](modules/11.-linear-regression-basics/)
+
+<strong><button type="button" class="wikilink" data-keyword="focus group" aria-haspopup="true">focus group</button></strong> — *3 mentions · 1 page*  
+[Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="in-depth interview" aria-haspopup="true">in-depth interview</button></strong> — *3 mentions · 2 pages*  
+[Social research: why and how](modules/social-research-why-and-how/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="index variable" aria-haspopup="true">index variable</button></strong> — *3 mentions · 2 pages*  
 [05. Computing variables](modules/05.-computing-variables/) · [15. Regression assumptions and diagnostics](modules/15.-regression-assumptions-diagnostics/)
 
-<strong><button type="button" class="wikilink" data-keyword="institutional review board" aria-haspopup="true">institutional review board</button></strong> — *3 mentions · 1 page*  
-[Research ethics](modules/research-ethics/)
+<strong><button type="button" class="wikilink" data-keyword="informed consent" aria-haspopup="true">informed consent</button></strong> — *3 mentions · 2 pages*  
+[Research ethics](modules/research-ethics/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="nonsignificant correlation" aria-haspopup="true">nonsignificant correlation</button></strong> — *3 mentions · 1 page*  
 [10. Correlation analysis](modules/10.-correlation-analysis/)
@@ -1209,8 +1263,11 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="ordinal" aria-haspopup="true">ordinal</button></strong> — *3 mentions · 2 pages*  
 [03. Descriptive statistics](modules/03.-descriptive-statistics/) · [04. Recoding variables](modules/04.-recoding-variables/)
 
-<strong><button type="button" class="wikilink" data-keyword="qualitative research" aria-haspopup="true">qualitative research</button></strong> — *3 mentions · 2 pages*  
-[Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
+<strong><button type="button" class="wikilink" data-keyword="probability sampling" aria-haspopup="true">probability sampling</button></strong> — *3 mentions · 3 pages*  
+[Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Probability sampling methods](modules/probability-sampling-methods/) · [Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="purposive sampling" aria-haspopup="true">purposive sampling</button></strong> — *3 mentions · 2 pages*  
+[Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="quantitative research" aria-haspopup="true">quantitative research</button></strong> — *3 mentions · 2 pages*  
 [Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
@@ -1221,14 +1278,23 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="research topic" aria-haspopup="true">research topic</button></strong> — *3 mentions · 1 page*  
 [Social research: why and how](modules/social-research-why-and-how/)
 
-<strong><button type="button" class="wikilink" data-keyword="significant correlation" aria-haspopup="true">significant correlation</button></strong> — *3 mentions · 1 page*  
-[10. Correlation analysis](modules/10.-correlation-analysis/)
-
 <strong><button type="button" class="wikilink" data-keyword="simple random sampling" aria-haspopup="true">simple random sampling</button></strong> — *3 mentions · 2 pages*  
 [Probability sampling methods](modules/probability-sampling-methods/) · [08. Probabilistic sampling](modules/08.-probabilistic-sampling/)
 
 <strong><button type="button" class="wikilink" data-keyword="site graph" aria-haspopup="true">site graph</button></strong> — *3 mentions · 1 page*  
 [Graphs](resources/site-guide/graphs/)
+
+<strong><button type="button" class="wikilink" data-keyword="snowball sampling" aria-haspopup="true">snowball sampling</button></strong> — *3 mentions · 2 pages*  
+[Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="social desirability bias" aria-haspopup="true">social desirability bias</button></strong> — *3 mentions · 2 pages*  
+[Survey modes](modules/survey-modes/) · [Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="strength of correlation" aria-haspopup="true">strength of correlation</button></strong> — *3 mentions · 1 page*  
+[10. Correlation analysis](modules/10.-correlation-analysis/)
+
+<strong><button type="button" class="wikilink" data-keyword="survey questions" aria-haspopup="true">survey questions</button></strong> — *3 mentions · 2 pages*  
+[Survey questions](modules/survey-questions/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="systematic random sampling" aria-haspopup="true">systematic random sampling</button></strong> — *3 mentions · 2 pages*  
 [Probability sampling methods](modules/probability-sampling-methods/) · [08. Probabilistic sampling](modules/08.-probabilistic-sampling/)
@@ -1242,6 +1308,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="alphabetical" aria-haspopup="true">alphabetical</button></strong> — *2 mentions · 1 page*  
 [Glossary](resources/site-guide/glossary/)
 
+<strong><button type="button" class="wikilink" data-keyword="anonymity" aria-haspopup="true">anonymity</button></strong> — *2 mentions · 1 page*  
+[Research ethics](modules/research-ethics/)
+
 <strong><button type="button" class="wikilink" data-keyword="by importance" aria-haspopup="true">by importance</button></strong> — *2 mentions · 1 page*  
 [Glossary](resources/site-guide/glossary/)
 
@@ -1253,9 +1322,6 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="concept" aria-haspopup="true">concept</button></strong> — *2 mentions · 1 page*  
 [Concepts and indicators](modules/concepts-and-indicators/)
-
-<strong><button type="button" class="wikilink" data-keyword="confidentiality" aria-haspopup="true">confidentiality</button></strong> — *2 mentions · 1 page*  
-[Research ethics](modules/research-ethics/)
 
 <strong><button type="button" class="wikilink" data-keyword="confounding variable" aria-haspopup="true">confounding variable</button></strong> — *2 mentions · 2 pages*  
 [10. Correlation analysis](modules/10.-correlation-analysis/) · [11. Linear regression basics](modules/11.-linear-regression-basics/)
@@ -1278,9 +1344,6 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="data analysis" aria-haspopup="true">data analysis</button></strong> — *2 mentions · 1 page*  
 [Social research: why and how](modules/social-research-why-and-how/)
 
-<strong><button type="button" class="wikilink" data-keyword="data security" aria-haspopup="true">data security</button></strong> — *2 mentions · 1 page*  
-[Research ethics](modules/research-ethics/)
-
 <strong><button type="button" class="wikilink" data-keyword="delineate the dimensions" aria-haspopup="true">delineate the dimensions</button></strong> — *2 mentions · 1 page*  
 [Concepts and indicators](modules/concepts-and-indicators/)
 
@@ -1290,8 +1353,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="dimension" aria-haspopup="true">dimension</button></strong> — *2 mentions · 1 page*  
 [Concepts and indicators](modules/concepts-and-indicators/)
 
-<strong><button type="button" class="wikilink" data-keyword="ethical research" aria-haspopup="true">ethical research</button></strong> — *2 mentions · 1 page*  
-[Research ethics](modules/research-ethics/)
+<strong><button type="button" class="wikilink" data-keyword="ethnographic research" aria-haspopup="true">ethnographic research</button></strong> — *2 mentions · 2 pages*  
+[Social research: why and how](modules/social-research-why-and-how/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="faking data" aria-haspopup="true">faking data</button></strong> — *2 mentions · 1 page*  
 [Research ethics](modules/research-ethics/)
@@ -1304,6 +1367,9 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="indicator" aria-haspopup="true">indicator</button></strong> — *2 mentions · 1 page*  
 [Concepts and indicators](modules/concepts-and-indicators/)
+
+<strong><button type="button" class="wikilink" data-keyword="institutional review board" aria-haspopup="true">institutional review board</button></strong> — *2 mentions · 1 page*  
+[Research ethics](modules/research-ethics/)
 
 <strong><button type="button" class="wikilink" data-keyword="interviewer effect" aria-haspopup="true">interviewer effect</button></strong> — *2 mentions · 1 page*  
 [Survey modes](modules/survey-modes/)
@@ -1325,6 +1391,9 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="moderate correlation" aria-haspopup="true">moderate correlation</button></strong> — *2 mentions · 1 page*  
 [10. Correlation analysis](modules/10.-correlation-analysis/)
+
+<strong><button type="button" class="wikilink" data-keyword="moderator" aria-haspopup="true">moderator</button></strong> — *2 mentions · 1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="negative correlation" aria-haspopup="true">negative correlation</button></strong> — *2 mentions · 1 page*  
 [10. Correlation analysis](modules/10.-correlation-analysis/)
@@ -1356,17 +1425,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="poverty rate" aria-haspopup="true">poverty rate</button></strong> — *2 mentions · 1 page*  
 [Sociology of poverty](modules/sociology-of-poverty/)
 
-<strong><button type="button" class="wikilink" data-keyword="privacy" aria-haspopup="true">privacy</button></strong> — *2 mentions · 1 page*  
-[Research ethics](modules/research-ethics/)
-
 <strong><button type="button" class="wikilink" data-keyword="private funders" aria-haspopup="true">private funders</button></strong> — *2 mentions · 1 page*  
 [Research ethics](modules/research-ethics/)
-
-<strong><button type="button" class="wikilink" data-keyword="probability sampling" aria-haspopup="true">probability sampling</button></strong> — *2 mentions · 2 pages*  
-[Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Probability sampling methods](modules/probability-sampling-methods/)
-
-<strong><button type="button" class="wikilink" data-keyword="purposive sampling" aria-haspopup="true">purposive sampling</button></strong> — *2 mentions · 1 page*  
-[Non-probability sampling methods](modules/nonprobability-sampling-methods/)
 
 <strong><button type="button" class="wikilink" data-keyword="quota sampling" aria-haspopup="true">quota sampling</button></strong> — *2 mentions · 1 page*  
 [Non-probability sampling methods](modules/nonprobability-sampling-methods/)
@@ -1386,12 +1446,6 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="sample size" aria-haspopup="true">sample size</button></strong> — *2 mentions · 2 pages*  
 [Non-probability sampling methods](modules/nonprobability-sampling-methods/) · [Probability sampling methods](modules/probability-sampling-methods/)
 
-<strong><button type="button" class="wikilink" data-keyword="snowball sampling" aria-haspopup="true">snowball sampling</button></strong> — *2 mentions · 1 page*  
-[Non-probability sampling methods](modules/nonprobability-sampling-methods/)
-
-<strong><button type="button" class="wikilink" data-keyword="social desirability bias" aria-haspopup="true">social desirability bias</button></strong> — *2 mentions · 1 page*  
-[Survey modes](modules/survey-modes/)
-
 <strong><button type="button" class="wikilink" data-keyword="social research" aria-haspopup="true">social research</button></strong> — *2 mentions · 2 pages*  
 [Social research: why and how](modules/social-research-why-and-how/) · [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
 
@@ -1401,17 +1455,11 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="stratified random sampling" aria-haspopup="true">stratified random sampling</button></strong> — *2 mentions · 1 page*  
 [Probability sampling methods](modules/probability-sampling-methods/)
 
-<strong><button type="button" class="wikilink" data-keyword="survey" aria-haspopup="true">survey</button></strong> — *2 mentions · 2 pages*  
-[Social research: why and how](modules/social-research-why-and-how/) · [Introduction to survey methodology](modules/introduction-to-survey-methodology/)
-
 <strong><button type="button" class="wikilink" data-keyword="survey modes" aria-haspopup="true">survey modes</button></strong> — *2 mentions · 1 page*  
 [Survey modes](modules/survey-modes/)
 
-<strong><button type="button" class="wikilink" data-keyword="survey questions" aria-haspopup="true">survey questions</button></strong> — *2 mentions · 1 page*  
-[Survey questions](modules/survey-questions/)
-
-<strong><button type="button" class="wikilink" data-keyword="voluntary participation" aria-haspopup="true">voluntary participation</button></strong> — *2 mentions · 1 page*  
-[Research ethics](modules/research-ethics/)
+<strong><button type="button" class="wikilink" data-keyword="voluntary participation" aria-haspopup="true">voluntary participation</button></strong> — *2 mentions · 2 pages*  
+[Research ethics](modules/research-ethics/) · [Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="wait" aria-haspopup="true">wait</button></strong> — *2 mentions · 2 pages*  
 [RStudio install](resources/getting-ready/rstudio-account-and-packages/) · [01. Introduction to RStudio](modules/01.-introduction-to-rstudio/)
@@ -1424,6 +1472,9 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="appointment" aria-haspopup="true">appointment</button></strong> — *1 mention · 1 page*  
 [Office hours](resources/guidelines/office-hours/)
+
+<strong><button type="button" class="wikilink" data-keyword="argumentative interaction" aria-haspopup="true">argumentative interaction</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="bad variables, good variables" aria-haspopup="true">bad variables, good variables</button></strong> — *1 mention · 1 page*  
 [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
@@ -1454,6 +1505,9 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="comparison dummy variable" aria-haspopup="true">comparison dummy variable</button></strong> — *1 mention · 1 page*  
 [12. Dummy variables](modules/12.-dummy-variables/)
+
+<strong><button type="button" class="wikilink" data-keyword="complementary interaction" aria-haspopup="true">complementary interaction</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="complex questions" aria-haspopup="true">complex questions</button></strong> — *1 mention · 1 page*  
 [Survey questions](modules/survey-questions/)
@@ -1497,6 +1551,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="current poverty snapshot" aria-haspopup="true">current poverty snapshot</button></strong> — *1 mention · 1 page*  
 [Sociology of poverty](modules/sociology-of-poverty/)
 
+<strong><button type="button" class="wikilink" data-keyword="data security" aria-haspopup="true">data security</button></strong> — *1 mention · 1 page*  
+[Research ethics](modules/research-ethics/)
+
 <strong><button type="button" class="wikilink" data-keyword="data terminology" aria-haspopup="true">data terminology</button></strong> — *1 mention · 1 page*  
 [02. Introduction to data and scripting](modules/02.-introduction-to-data-and-scripting/)
 
@@ -1536,9 +1593,6 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="elements of surveys" aria-haspopup="true">elements of surveys</button></strong> — *1 mention · 1 page*  
 [Introduction to survey methodology](modules/introduction-to-survey-methodology/)
 
-<strong><button type="button" class="wikilink" data-keyword="ethnographic research" aria-haspopup="true">ethnographic research</button></strong> — *1 mention · 1 page*  
-[Social research: why and how](modules/social-research-why-and-how/)
-
 <strong><button type="button" class="wikilink" data-keyword="exhaustive" aria-haspopup="true">exhaustive</button></strong> — *1 mention · 1 page*  
 [Survey questions](modules/survey-questions/)
 
@@ -1571,6 +1625,12 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="graphs" aria-haspopup="true">graphs</button></strong> — *1 mention · 1 page*  
 [Graphs](resources/site-guide/graphs/)
+
+<strong><button type="button" class="wikilink" data-keyword="group interaction" aria-haspopup="true">group interaction</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="groupthink" aria-haspopup="true">groupthink</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="gss" aria-haspopup="true">gss</button></strong> — *1 mention · 1 page*  
 [01. Introduction to RStudio](modules/01.-introduction-to-rstudio/)
@@ -1608,17 +1668,11 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="how to work with codes" aria-haspopup="true">how to work with codes</button></strong> — *1 mention · 1 page*  
 [02. Introduction to data and scripting](modules/02.-introduction-to-data-and-scripting/)
 
-<strong><button type="button" class="wikilink" data-keyword="in-depth interview" aria-haspopup="true">in-depth interview</button></strong> — *1 mention · 1 page*  
-[Social research: why and how](modules/social-research-why-and-how/)
-
 <strong><button type="button" class="wikilink" data-keyword="in-person meeting" aria-haspopup="true">in-person meeting</button></strong> — *1 mention · 1 page*  
 [Office hours](resources/guidelines/office-hours/)
 
 <strong><button type="button" class="wikilink" data-keyword="individualistic perspective" aria-haspopup="true">individualistic perspective</button></strong> — *1 mention · 1 page*  
 [Sociology of poverty](modules/sociology-of-poverty/)
-
-<strong><button type="button" class="wikilink" data-keyword="informed consent" aria-haspopup="true">informed consent</button></strong> — *1 mention · 1 page*  
-[Research ethics](modules/research-ethics/)
 
 <strong><button type="button" class="wikilink" data-keyword="inter-rater reliability" aria-haspopup="true">inter-rater reliability</button></strong> — *1 mention · 1 page*  
 [Concepts and indicators](modules/concepts-and-indicators/)
@@ -1659,6 +1713,12 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="model code" aria-haspopup="true">model code</button></strong> — *1 mention · 1 page*  
 [02. Introduction to data and scripting](modules/02.-introduction-to-data-and-scripting/)
 
+<strong><button type="button" class="wikilink" data-keyword="moderator guide" aria-haspopup="true">moderator guide</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
+
+<strong><button type="button" class="wikilink" data-keyword="moderator involvement" aria-haspopup="true">moderator involvement</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="mouse shortcuts" aria-haspopup="true">mouse shortcuts</button></strong> — *1 mention · 1 page*  
 [02. Introduction to data and scripting](modules/02.-introduction-to-data-and-scripting/)
 
@@ -1671,6 +1731,9 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="mutually exclusive" aria-haspopup="true">mutually exclusive</button></strong> — *1 mention · 1 page*  
 [Survey questions](modules/survey-questions/)
 
+<strong><button type="button" class="wikilink" data-keyword="natural groups" aria-haspopup="true">natural groups</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
+
 <strong><button type="button" class="wikilink" data-keyword="neutral questions" aria-haspopup="true">neutral questions</button></strong> — *1 mention · 1 page*  
 [Survey questions](modules/survey-questions/)
 
@@ -1682,6 +1745,9 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="normal distribution" aria-haspopup="true">normal distribution</button></strong> — *1 mention · 1 page*  
 [15. Regression assumptions and diagnostics](modules/15.-regression-assumptions-diagnostics/)
+
+<strong><button type="button" class="wikilink" data-keyword="null hypothesis" aria-haspopup="true">null hypothesis</button></strong> — *1 mention · 1 page*  
+[10. Correlation analysis](modules/10.-correlation-analysis/)
 
 <strong><button type="button" class="wikilink" data-keyword="odds ratio" aria-haspopup="true">odds ratio</button></strong> — *1 mention · 1 page*  
 [13. Logistic regression basics](modules/13.-logistic-regression-basics/)
@@ -1736,6 +1802,9 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="primacy effect" aria-haspopup="true">primacy effect</button></strong> — *1 mention · 1 page*  
 [Survey modes](modules/survey-modes/)
+
+<strong><button type="button" class="wikilink" data-keyword="privacy" aria-haspopup="true">privacy</button></strong> — *1 mention · 1 page*  
+[Research ethics](modules/research-ethics/)
 
 <strong><button type="button" class="wikilink" data-keyword="processing error" aria-haspopup="true">processing error</button></strong> — *1 mention · 1 page*  
 [Survey modes](modules/survey-modes/)
@@ -1854,11 +1923,17 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="significance of extended family members" aria-haspopup="true">significance of extended family members</button></strong> — *1 mention · 1 page*  
 [Sociology of poverty](modules/sociology-of-poverty/)
 
+<strong><button type="button" class="wikilink" data-keyword="significant correlation" aria-haspopup="true">significant correlation</button></strong> — *1 mention · 1 page*  
+[10. Correlation analysis](modules/10.-correlation-analysis/)
+
 <strong><button type="button" class="wikilink" data-keyword="simple questions" aria-haspopup="true">simple questions</button></strong> — *1 mention · 1 page*  
 [Survey questions](modules/survey-questions/)
 
 <strong><button type="button" class="wikilink" data-keyword="single-barreled questions" aria-haspopup="true">single-barreled questions</button></strong> — *1 mention · 1 page*  
 [Survey questions](modules/survey-questions/)
+
+<strong><button type="button" class="wikilink" data-keyword="size of focus groups" aria-haspopup="true">size of focus groups</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="social research process" aria-haspopup="true">social research process</button></strong> — *1 mention · 1 page*  
 [Social research: why and how](modules/social-research-why-and-how/)
@@ -1881,8 +1956,8 @@ Click any keyword to see every occurrence with full context.
 <strong><button type="button" class="wikilink" data-keyword="steps of using rstudio" aria-haspopup="true">steps of using rstudio</button></strong> — *1 mention · 1 page*  
 [01. Introduction to RStudio](modules/01.-introduction-to-rstudio/)
 
-<strong><button type="button" class="wikilink" data-keyword="strength of correlation" aria-haspopup="true">strength of correlation</button></strong> — *1 mention · 1 page*  
-[10. Correlation analysis](modules/10.-correlation-analysis/)
+<strong><button type="button" class="wikilink" data-keyword="stratifying criteria" aria-haspopup="true">stratifying criteria</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="strong correlation" aria-haspopup="true">strong correlation</button></strong> — *1 mention · 1 page*  
 [10. Correlation analysis](modules/10.-correlation-analysis/)
@@ -1919,6 +1994,9 @@ Click any keyword to see every occurrence with full context.
 
 <strong><button type="button" class="wikilink" data-keyword="the “what about it” test" aria-haspopup="true">the “what about it” test</button></strong> — *1 mention · 1 page*  
 [The ABC’s of a research project](modules/the-abcs-of-a-research-project/)
+
+<strong><button type="button" class="wikilink" data-keyword="theoretical saturation" aria-haspopup="true">theoretical saturation</button></strong> — *1 mention · 1 page*  
+[Focus groups](modules/focus-groups/)
 
 <strong><button type="button" class="wikilink" data-keyword="time and cost" aria-haspopup="true">time and cost</button></strong> — *1 mention · 1 page*  
 [Probability sampling methods](modules/probability-sampling-methods/)
@@ -2090,7 +2168,7 @@ Click any keyword to see every occurrence with full context.
 
 > 12 new
 
-<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="ethical research" aria-haspopup="true">ethical research</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="voluntary participation" aria-haspopup="true">voluntary participation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="anonymity" aria-haspopup="true">anonymity</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="confidentiality" aria-haspopup="true">confidentiality</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="privacy" aria-haspopup="true">privacy</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="data security" aria-haspopup="true">data security</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="institutional review board" aria-haspopup="true">institutional review board</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="informed consent" aria-haspopup="true">informed consent</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="unethical practices" aria-haspopup="true">unethical practices</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="faking surveys" aria-haspopup="true">faking surveys</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="faking data" aria-haspopup="true">faking data</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="private funders" aria-haspopup="true">private funders</button></strong></span></div>
+<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="ethical research" aria-haspopup="true">ethical research</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="voluntary participation" aria-haspopup="true">voluntary participation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="informed consent" aria-haspopup="true">informed consent</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="anonymity" aria-haspopup="true">anonymity</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="confidentiality" aria-haspopup="true">confidentiality</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="privacy" aria-haspopup="true">privacy</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="data security" aria-haspopup="true">data security</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="institutional review board" aria-haspopup="true">institutional review board</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="unethical practices" aria-haspopup="true">unethical practices</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="faking surveys" aria-haspopup="true">faking surveys</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="faking data" aria-haspopup="true">faking data</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="private funders" aria-haspopup="true">private funders</button></strong></span></div>
 
 ## 08. Probabilistic sampling
 
@@ -2102,7 +2180,7 @@ Click any keyword to see every occurrence with full context.
 
 > 2 new<span class="glossary-module-count--recurring"> + 3 recurring</span>
 
-<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="stacked bar graph for multiple variables" aria-haspopup="true">stacked bar graph for multiple variables</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="categorical" aria-haspopup="true">categorical</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="stacked bar graph by groups" aria-haspopup="true">stacked bar graph by groups</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="outcome variable" aria-haspopup="true">outcome variable</button></strong></span></div>
+<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="stacked bar graph for multiple variables" aria-haspopup="true">stacked bar graph for multiple variables</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="categorical" aria-haspopup="true">categorical</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="grouped bar graph" aria-haspopup="true">grouped bar graph</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="outcome variable" aria-haspopup="true">outcome variable</button></strong></span></div>
 
 ## Survey questions
 
@@ -2112,15 +2190,9 @@ Click any keyword to see every occurrence with full context.
 
 ## 10. Correlation analysis
 
-> 19 new<span class="glossary-module-count--recurring"> + 1 recurring</span>
+> 20 new<span class="glossary-module-count--recurring"> + 1 recurring</span>
 
-<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="correlation analysis" aria-haspopup="true">correlation analysis</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="r-value" aria-haspopup="true">r-value</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="significance of correlation" aria-haspopup="true">significance of correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="nonsignificant correlation" aria-haspopup="true">nonsignificant correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="significant correlation" aria-haspopup="true">significant correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="direction of correlation" aria-haspopup="true">direction of correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="positive correlation" aria-haspopup="true">positive correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="negative correlation" aria-haspopup="true">negative correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="strength of correlation" aria-haspopup="true">strength of correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="weak correlation" aria-haspopup="true">weak correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="moderate correlation" aria-haspopup="true">moderate correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="strong correlation" aria-haspopup="true">strong correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="confounding variable" aria-haspopup="true">confounding variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="bivariate correlation" aria-haspopup="true">bivariate correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="correlation table" aria-haspopup="true">correlation table</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="scatterplot graph" aria-haspopup="true">scatterplot graph</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="multivariate correlation" aria-haspopup="true">multivariate correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="correlation table matrix" aria-haspopup="true">correlation table matrix</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="scatterplot graph matrix" aria-haspopup="true">scatterplot graph matrix</button></strong></span></div>
-
-## 11. Linear regression basics
-
-> 17 new<span class="glossary-module-count--recurring"> + 7 recurring</span>
-
-<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="regression" aria-haspopup="true">regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="outcome variable" aria-haspopup="true">outcome variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="correlation analysis" aria-haspopup="true">correlation analysis</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="types of regression modeling based on outcome variable" aria-haspopup="true">types of regression modeling based on outcome variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="linear regression" aria-haspopup="true">linear regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="continuous" aria-haspopup="true">continuous</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="logistic regression" aria-haspopup="true">logistic regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="binary" aria-haspopup="true">binary</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="types of regression modeling based on modeling type" aria-haspopup="true">types of regression modeling based on modeling type</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="explanatory modeling" aria-haspopup="true">explanatory modeling</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="predictive modeling" aria-haspopup="true">predictive modeling</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="descriptive modeling" aria-haspopup="true">descriptive modeling</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="coefficient" aria-haspopup="true">coefficient</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="standard error" aria-haspopup="true">standard error</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="standardized coefficient" aria-haspopup="true">standardized coefficient</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="adjusted r-squared" aria-haspopup="true">adjusted r-squared</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="confounding variable" aria-haspopup="true">confounding variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="linear regression interpretation specifics" aria-haspopup="true">linear regression interpretation specifics</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="reporting of coefficients" aria-haspopup="true">reporting of coefficients</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="unit of analysis" aria-haspopup="true">unit of analysis</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="reporting of standardized coefficients" aria-haspopup="true">reporting of standardized coefficients</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="reporting of adjusted r-squared" aria-haspopup="true">reporting of adjusted r-squared</button></strong></span></div>
+<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="correlation analysis" aria-haspopup="true">correlation analysis</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="r-value" aria-haspopup="true">r-value</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="significance of correlation" aria-haspopup="true">significance of correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="null hypothesis" aria-haspopup="true">null hypothesis</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="nonsignificant correlation" aria-haspopup="true">nonsignificant correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="significant correlation" aria-haspopup="true">significant correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="direction of correlation" aria-haspopup="true">direction of correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="positive correlation" aria-haspopup="true">positive correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="negative correlation" aria-haspopup="true">negative correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="strength of correlation" aria-haspopup="true">strength of correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="weak correlation" aria-haspopup="true">weak correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="moderate correlation" aria-haspopup="true">moderate correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="strong correlation" aria-haspopup="true">strong correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="confounding variable" aria-haspopup="true">confounding variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="bivariate correlation" aria-haspopup="true">bivariate correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="correlation table" aria-haspopup="true">correlation table</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="scatterplot graph" aria-haspopup="true">scatterplot graph</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="multivariate correlation" aria-haspopup="true">multivariate correlation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="correlation table matrix" aria-haspopup="true">correlation table matrix</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="scatterplot graph matrix" aria-haspopup="true">scatterplot graph matrix</button></strong></span></div>
 
 ## Survey modes
 
@@ -2128,11 +2200,23 @@ Click any keyword to see every occurrence with full context.
 
 <div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="survey modes" aria-haspopup="true">survey modes</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="interviewer-administered survey" aria-haspopup="true">interviewer-administered survey</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="face-to-face surveys" aria-haspopup="true">face-to-face surveys</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="telephone surveys" aria-haspopup="true">telephone surveys</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="self-completion survey" aria-haspopup="true">self-completion survey</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="postal surveys" aria-haspopup="true">postal surveys</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="online surveys" aria-haspopup="true">online surveys</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="interviewer effect" aria-haspopup="true">interviewer effect</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="social desirability bias" aria-haspopup="true">social desirability bias</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="interviewer variance" aria-haspopup="true">interviewer variance</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="mode effect" aria-haspopup="true">mode effect</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="primacy effect" aria-haspopup="true">primacy effect</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="recency effect" aria-haspopup="true">recency effect</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="survey errors" aria-haspopup="true">survey errors</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="coverage error" aria-haspopup="true">coverage error</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="nonresponse error" aria-haspopup="true">nonresponse error</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="response rate" aria-haspopup="true">response rate</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="unit nonresponse" aria-haspopup="true">unit nonresponse</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="item nonresponse" aria-haspopup="true">item nonresponse</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="measurement error" aria-haspopup="true">measurement error</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="processing error" aria-haspopup="true">processing error</button></strong></span></div>
 
+## 11. Linear regression basics
+
+> 17 new<span class="glossary-module-count--recurring"> + 7 recurring</span>
+
+<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="regression" aria-haspopup="true">regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="outcome variable" aria-haspopup="true">outcome variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="correlation analysis" aria-haspopup="true">correlation analysis</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="types of regression modeling based on outcome variable" aria-haspopup="true">types of regression modeling based on outcome variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="linear regression" aria-haspopup="true">linear regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="continuous" aria-haspopup="true">continuous</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="logistic regression" aria-haspopup="true">logistic regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="binary" aria-haspopup="true">binary</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="types of regression modeling based on modeling type" aria-haspopup="true">types of regression modeling based on modeling type</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="explanatory modeling" aria-haspopup="true">explanatory modeling</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="predictive modeling" aria-haspopup="true">predictive modeling</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="descriptive modeling" aria-haspopup="true">descriptive modeling</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="coefficient" aria-haspopup="true">coefficient</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="standard error" aria-haspopup="true">standard error</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="standardized coefficient" aria-haspopup="true">standardized coefficient</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="adjusted r-squared" aria-haspopup="true">adjusted r-squared</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="confounding variable" aria-haspopup="true">confounding variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="linear regression interpretation specifics" aria-haspopup="true">linear regression interpretation specifics</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="reporting of coefficients" aria-haspopup="true">reporting of coefficients</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="unit of analysis" aria-haspopup="true">unit of analysis</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="reporting of standardized coefficients" aria-haspopup="true">reporting of standardized coefficients</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="reporting of adjusted r-squared" aria-haspopup="true">reporting of adjusted r-squared</button></strong></span></div>
+
+## Focus groups
+
+> 12 new<span class="glossary-module-count--recurring"> + 14 recurring</span>
+
+<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="focus group" aria-haspopup="true">focus group</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="moderator" aria-haspopup="true">moderator</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="in-depth interview" aria-haspopup="true">in-depth interview</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="qualitative research" aria-haspopup="true">qualitative research</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="survey" aria-haspopup="true">survey</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="survey questions" aria-haspopup="true">survey questions</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="probability sampling" aria-haspopup="true">probability sampling</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="ethnographic research" aria-haspopup="true">ethnographic research</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="theoretical saturation" aria-haspopup="true">theoretical saturation</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="stratifying criteria" aria-haspopup="true">stratifying criteria</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="size of focus groups" aria-haspopup="true">size of focus groups</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="purposive sampling" aria-haspopup="true">purposive sampling</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="snowball sampling" aria-haspopup="true">snowball sampling</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="natural groups" aria-haspopup="true">natural groups</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="moderator involvement" aria-haspopup="true">moderator involvement</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="moderator guide" aria-haspopup="true">moderator guide</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="open-ended questions" aria-haspopup="true">open-ended questions</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="confidentiality" aria-haspopup="true">confidentiality</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="informed consent" aria-haspopup="true">informed consent</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="group interaction" aria-haspopup="true">group interaction</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="complementary interaction" aria-haspopup="true">complementary interaction</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="argumentative interaction" aria-haspopup="true">argumentative interaction</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="groupthink" aria-haspopup="true">groupthink</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="social desirability bias" aria-haspopup="true">social desirability bias</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="ethical research" aria-haspopup="true">ethical research</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="voluntary participation" aria-haspopup="true">voluntary participation</button></strong></span></div>
+
 ## 12. Dummy variables
 
-> 3 new<span class="glossary-module-count--recurring"> + 4 recurring</span>
+> 3 new<span class="glossary-module-count--recurring"> + 5 recurring</span>
 
-<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="dummy variable" aria-haspopup="true">dummy variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="omitting dummy variable" aria-haspopup="true">omitting dummy variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="comparison dummy variable" aria-haspopup="true">comparison dummy variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="linear regression" aria-haspopup="true">linear regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="outcome variable" aria-haspopup="true">outcome variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="adjusted r-squared" aria-haspopup="true">adjusted r-squared</button></strong></span></div>
+<div class="glossary-module-concepts"><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="dummy variable" aria-haspopup="true">dummy variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="omitting dummy variable" aria-haspopup="true">omitting dummy variable</button></strong></span><span class="glossary-tag"><strong><button type="button" class="wikilink" data-keyword="comparison dummy variable" aria-haspopup="true">comparison dummy variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="linear regression" aria-haspopup="true">linear regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="outcome variable" aria-haspopup="true">outcome variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="adjusted r-squared" aria-haspopup="true">adjusted r-squared</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong></span></div>
 
 ## 13. Logistic regression basics
 
@@ -2142,9 +2226,9 @@ Click any keyword to see every occurrence with full context.
 
 ## 14. Modeling exercises
 
-> 0 new<span class="glossary-module-count--recurring"> + 4 recurring</span>
+> 0 new<span class="glossary-module-count--recurring"> + 5 recurring</span>
 
-<div class="glossary-module-concepts"><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="logistic regression" aria-haspopup="true">logistic regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="outcome variable" aria-haspopup="true">outcome variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="tjur r-squared" aria-haspopup="true">tjur r-squared</button></strong></span></div>
+<div class="glossary-module-concepts"><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="logistic regression" aria-haspopup="true">logistic regression</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="factor variable" aria-haspopup="true">factor variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="outcome variable" aria-haspopup="true">outcome variable</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="tjur r-squared" aria-haspopup="true">tjur r-squared</button></strong></span><span class="glossary-tag glossary-tag--recurring"><strong><button type="button" class="wikilink" data-keyword="p-value" aria-haspopup="true">p-value</button></strong></span></div>
 
 ## 15. Regression assumptions and diagnostics
 

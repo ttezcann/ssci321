@@ -31,7 +31,7 @@ tags:
 # [[Sampling concepts]]
 - !!! abstract "Is the soup salty?"
     - You’ve made soup, and you want to know if it’s salty. What would you do?
-        - ![soup](../assets/attachments/modules/nonprobability-sampling-methods/soup.png)
+        - ![soup](../assets/modules/nonprobability-sampling-methods/soup.png)
             - ??? tip "Show the answer"
                 - Stir the soup ➜ This ensures everything is mixed evenly.
                 - Take a spoonful ➜ This small portion represents the whole pot.
@@ -47,7 +47,7 @@ tags:
 - **[[Sample]]**: The segment of population that is selected for investigation.
 - **[[Sampling]]**: The process of selecting units from a population so that we can generalize our results over the sample.
 - **[[Randomness]]**: Everyone in the population has an equal chance of being selected
-    - ![A circular diagram illustrating the relationship between a population and a sample. A large oval labeled “Population” contains many small person icons, and a smaller oval labeled “Sample” contains fewer person icons. Arrows show two directions: selecting a sample from the population and generalizing conclusions from the sample back to the population.](../assets/attachments/modules/nonprobability-sampling-methods/population-sample.png){width="400"}
+    - ![A circular diagram illustrating the relationship between a population and a sample. A large oval labeled “Population” contains many small person icons, and a smaller oval labeled “Sample” contains fewer person icons. Arrows show two directions: selecting a sample from the population and generalizing conclusions from the sample back to the population.](../assets/modules/nonprobability-sampling-methods/population-sample.png){width="400"}
 - We almost always sample.
     - Time and cost make it impossible to study every relevant case.
 - A representative sample is designed to act as a small version of the wider population.
@@ -97,7 +97,7 @@ tags:
     - In this type of sampling, researcher selects any participant who is readily available to participate in the study (e.g., people in your network, people in your classroom).
 - Their participation happens based on availability.
 - Useful when piloting a research. This type of sampling can be cost and time effective in the case of pilot studies.
-- ![A highlighted circle indicating a subset. An arrow points from this subset to a separate circle which contains fewer person icons, illustrating that the sample is taken from an easily accessible portion of the population rather than randomly.](../assets/attachments/modules/nonprobability-sampling-methods/convenience-sampling.png){width="500"}
+- ![A highlighted circle indicating a subset. An arrow points from this subset to a separate circle which contains fewer person icons, illustrating that the sample is taken from an easily accessible portion of the population rather than randomly.](../assets/modules/nonprobability-sampling-methods/convenience-sampling.png){width="500"}
 
 <!-- slide-break -->
 ### [[Purposive sampling]]
@@ -114,7 +114,7 @@ tags:
 - Also known as judgmental sampling.
 - A technique by which the researcher targets the sampling to a very specific population with unique characteristics (e.g., freshman students, high school dropouts, children who were homeschooled).
 - Homogenous sampling is a type of purposive sampling where participants are chosen based on a trait or characteristic.
-- ![Alt text](../assets/attachments/modules/nonprobability-sampling-methods/purposive-sampling.png){width="500"}
+- ![Alt text](../assets/modules/nonprobability-sampling-methods/purposive-sampling.png){width="500"}
 <!-- slide-break -->
 
 ### [[Snowball sampling]]
@@ -133,7 +133,7 @@ tags:
         - In this type of sampling participants are selected by word-of-mouth.
 - Sample may not be representative of the population as participants know each other in some way and may share characteristics such as social class, income, or religion.
     - Benefits to this strategy include its usefulness in identifying hard to reach populations (e.g., drug users).
-- ![Alt text](../assets/attachments/modules/nonprobability-sampling-methods/snowball-sampling.png){width="500"}
+- ![Alt text](../assets/modules/nonprobability-sampling-methods/snowball-sampling.png){width="500"}
 <!-- slide-break -->
 ### [[Quota sampling]]
 - !!! quote "Discussion"
@@ -154,4 +154,4 @@ tags:
 - It is a popular method for market researchers.
     - Participants are generally recruited on the streets.
         - Researchers stand at a street corner and conducts interviews until obtaining a quota.
-- ![Alt text](../assets/attachments/modules/nonprobability-sampling-methods/quota-sampling.png){width="500"}
+- ![Alt text](../assets/modules/nonprobability-sampling-methods/quota-sampling.png){width="500"}

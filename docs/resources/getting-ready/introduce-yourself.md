@@ -20,12 +20,12 @@ tags:
 5. Highlight the link and copy.
     1. You will paste this link at the top of "Introduce yourself" assignment.
 
-    - ![Speakpipe interface](../../assets/attachments/resources/getting-ready/introduce-yourself/speakpipe.png)
+    - ![Speakpipe interface](../../assets/resources/getting-ready/introduce-yourself/speakpipe.png)
 
 - !!! warning "If you get "Microphone access error":"
     1. Click the "settings" on your browser.
     2. Turn "Microphone" on.
-        - ![Microphone error](../../assets/attachments/resources/getting-ready/introduce-yourself/microphone-error.png)
+        - ![Microphone error](../../assets/resources/getting-ready/introduce-yourself/microphone-error.png)
     - Alternatively, you can use your phone or tablet to create a voice link.
 
 ## Introduce yourself
@@ -53,4 +53,4 @@ tags:
 6. Click on your photo and click "Image Options."
 7. Choose "Extra Large."
 8. Click "Done," and finally click "Reply."
-    - ![Embed photo](../../assets/attachments/resources/getting-ready/introduce-yourself/embed-photo.png)
+    - ![Embed photo](../../assets/resources/getting-ready/introduce-yourself/embed-photo.png)

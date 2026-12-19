@@ -23,11 +23,11 @@ tags:
 
 ## Creating a folder
 - Go to [https://drive.google.com/drive](https://drive.google.com/drive) and make sure you log in with your CSUMB account, **NOT** your personal Gmail account.
-    - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/profile.png)
+    - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/profile.png)
 
 1. On the main page of Google Drive, click “+ New” 
 2. Click “New folder.”
-    - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/create-folder.png)
+    - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/create-folder.png)
 
 ## Naming the folder
 1. Type the code of **THIS** class and your name and last name.
@@ -37,14 +37,14 @@ tags:
         3. DO NOT type the section, such as SOC120-90, SOC399-91.
         4. DO NOT use lower case, such as soc120 or ssci321.
 2. Click “Create.”
-    - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/naming-folder.png)
+    - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/naming-folder.png)
 
 ## Add to starred and choose a color
 1. Right click on the folder you just created. This is your Google Drive class folder.
 2. Click “Organize.”
 3. Click “Add to Starred.”
 4. Right click on the folder you just created again ➜ “Organize” ➜ Choose a color you like under “Folder color.”
-    - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/add-starred.png)
+    - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/add-starred.png)
 
 ## Creating subfolder for each week
 1. Double click on your Google Drive class folder and open it.
@@ -79,14 +79,14 @@ tags:
         - Week 16 (12/14 - 12/20)
 
 5. Click "Create" after pasting each Week name.
-    - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/paste-folders.png)
+    - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/paste-folders.png)
 
 ## Sharing the Google Drive class folder with me
 ### Click share
 1. Right click on the folder you just created one more time
 2. Click “Share.”
 3. Click “Share” again.
-    - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/share-google-drive.png)
+    - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/share-google-drive.png)
 
 ### Send it
 1. Choose “Anyone with the link” under the “General access.” It's "Restricted" by default.
@@ -96,7 +96,7 @@ tags:
 4. Make sure you see "Editor."
 5. Make sure "Notify people" is checked.
 6. Click "Send."
-    - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/send-it.png)
+    - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/send-it.png)
 
 ## Submission to Canvas
 ### Begin the quiz
@@ -105,9 +105,9 @@ tags:
     1. Right click on your Google Drive class folder.
     2. Click "Share."
     3. Click "Copy link."
-        - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/copy-link.png)
+        - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/copy-link.png)
 
 ### Paste it
 1. Paste (control or cmd + V) the link you copied from the step above.
 2. Click "Submit."
-    - ![Alt text](../../assets/attachments/resources/getting-ready/google-drive-assignment/canvas-view.png)
+    - ![Alt text](../../assets/resources/getting-ready/google-drive-assignment/canvas-view.png)

@@ -182,4 +182,4 @@ tags:
     - Some second-generation respondents said "work" because they were explaining why their parents migrated.
         - But they should have selected "My parents brought me as a child."
 - This shows how "Other" can create confusion.
-    - ![Alt text](../assets/attachments/modules/survey-questions/other.png)
+    - ![Alt text](../assets/modules/survey-questions/other.png)

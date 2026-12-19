@@ -19,14 +19,14 @@ tags:
 
 ## [[By page]] view
 
-- ![Glossary organized by the page where each concept first appears, with concepts listed under module headings.](../../assets/attachments/resources/site-guide/glossary/glossary-by-page.png){ width="500" }
+- ![Glossary organized by the page where each concept first appears, with concepts listed under module headings.](../../assets/resources/site-guide/glossary/glossary-by-page.png){ width="500" }
     - This view also shows recurring concepts in a different color
-        - ![In the By page view, recurring concepts are shown in a different color from newly introduced concepts.](../../assets/attachments/resources/site-guide/glossary/glossary-by-page-recur.png){ width="500" }
+        - ![In the By page view, recurring concepts are shown in a different color from newly introduced concepts.](../../assets/resources/site-guide/glossary/glossary-by-page-recur.png){ width="500" }
 
 ## [[Alphabetical]] view
 
-- ![Glossary organized alphabetically, with each concept followed by the number of pages containing it and links to those pages.](../../assets/attachments/resources/site-guide/glossary/glossary-alphabetical.png){ width="500" }
+- ![Glossary organized alphabetically, with each concept followed by the number of pages containing it and links to those pages.](../../assets/resources/site-guide/glossary/glossary-alphabetical.png){ width="500" }
 
 ## [[By importance]] view
 
-- ![Glossary ranked by most-mentioned concepts, showing each concept’s number of mentions, number of pages, and links to those pages.](../../assets/attachments/resources/site-guide/glossary/glossary-importance.png){ width="500" }
+- ![Glossary ranked by most-mentioned concepts, showing each concept’s number of mentions, number of pages, and links to those pages.](../../assets/resources/site-guide/glossary/glossary-importance.png){ width="500" }

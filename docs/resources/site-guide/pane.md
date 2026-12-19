@@ -9,7 +9,7 @@ knotis_content:
 ---
 
 # Pane view
-- ![Pane showing details for the “Linear regression” concept. Numbered callouts identify the pane header and mention count (1), concept graph (2), return-to-graph control (3), pages in the path (4), concept content and highlighted links (5), share control (6), and close button (7).](../../assets/attachments/resources/site-guide/pane/pane-details.png)
+- ![Pane showing details for the “Linear regression” concept. Numbered callouts identify the pane header and mention count (1), concept graph (2), return-to-graph control (3), pages in the path (4), concept content and highlighted links (5), share control (6), and close button (7).](../../assets/resources/site-guide/pane/pane-details.png)
     1. This is the pane of "linear regression" wikilink.
         1. This part shows the number of mentions and pages including this concept, with back/forward controls.
     2. Shows the [[concept graph]] of "linear regression" wikilink.
