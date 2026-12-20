@@ -25,32 +25,32 @@ nav = [
     { "Content tags" = "explore/content-tags.md" },
   ]},
   { "Lectures" = [
-    { "Social research: why and how" = "modules/social-research-why-and-how.md" },
-    { "01. Introduction to RStudio" = "modules/01.-introduction-to-rstudio.md" },
-    { "The ABC's of a research project" = "modules/the-abcs-of-a-research-project.md" },
-    { "02. Introduction to data and scripting" = "modules/02.-introduction-to-data-and-scripting.md" },
-    { "Introduction to survey methodology" = "modules/introduction-to-survey-methodology.md" },
-    { "03. Descriptive statistics" = "modules/03.-descriptive-statistics.md" },
-    { "Concepts and indicators" = "modules/concepts-and-indicators.md" },
-    { "04. Recoding variables" = "modules/04.-recoding-variables.md" },
-    { "Sociology of poverty" = "modules/sociology-of-poverty.md" },
-    { "05. Computing variables" = "modules/05.-computing-variables.md" },
-    { "Non-probability sampling methods" = "modules/nonprobability-sampling-methods.md" },
-    { "06. Chi-square analysis" = "modules/06.-chi-square-analysis.md" },
-    { "Probability sampling methods" = "modules/probability-sampling-methods.md" },
-    { "07. T-test analysis" = "modules/07.-t-test-analysis.md" },
-    { "Research ethics" = "modules/research-ethics.md" },
-    { "08. Probabilistic sampling" = "modules/08.-probabilistic-sampling.md" },
-    { "09. Visualization" = "modules/09.-visualization.md" },
-    { "Survey questions" = "modules/survey-questions.md" },
-    { "10. Correlation analysis" = "modules/10.-correlation-analysis.md" },
-    { "Survey modes" = "modules/survey-modes.md" },
-    { "11. Linear regression basics" = "modules/11.-linear-regression-basics.md" },
-    { "Focus groups" = "modules/focus-groups.md" },
-    { "12. Dummy variables" = "modules/12.-dummy-variables.md" },
-    { "13. Logistic regression basics" = "modules/13.-logistic-regression-basics.md" },
-    { "14. Modeling exercises" = "modules/14.-modeling-exercises.md" },
-    { "15. Regression assumptions and diagnostics" = "modules/15.-regression-assumptions-diagnostics.md" },
+    { "Social research: why and how" = "lectures/social-research-why-and-how.md" },
+    { "01. Introduction to RStudio" = "lectures/01.-introduction-to-rstudio.md" },
+    { "The ABC's of a research project" = "lectures/the-abcs-of-a-research-project.md" },
+    { "02. Introduction to data and scripting" = "lectures/02.-introduction-to-data-and-scripting.md" },
+    { "Introduction to survey methodology" = "lectures/introduction-to-survey-methodology.md" },
+    { "03. Descriptive statistics" = "lectures/03.-descriptive-statistics.md" },
+    { "Concepts and indicators" = "lectures/concepts-and-indicators.md" },
+    { "04. Recoding variables" = "lectures/04.-recoding-variables.md" },
+    { "Sociology of poverty" = "lectures/sociology-of-poverty.md" },
+    { "05. Computing variables" = "lectures/05.-computing-variables.md" },
+    { "Non-probability sampling methods" = "lectures/nonprobability-sampling-methods.md" },
+    { "06. Chi-square analysis" = "lectures/06.-chi-square-analysis.md" },
+    { "Probability sampling methods" = "lectures/probability-sampling-methods.md" },
+    { "07. T-test analysis" = "lectures/07.-t-test-analysis.md" },
+    { "Research ethics" = "lectures/research-ethics.md" },
+    { "08. Probabilistic sampling" = "lectures/08.-probabilistic-sampling.md" },
+    { "09. Visualization" = "lectures/09.-visualization.md" },
+    { "Survey questions" = "lectures/survey-questions.md" },
+    { "10. Correlation analysis" = "lectures/10.-correlation-analysis.md" },
+    { "Survey modes" = "lectures/survey-modes.md" },
+    { "11. Linear regression basics" = "lectures/11.-linear-regression-basics.md" },
+    { "Focus groups" = "lectures/focus-groups.md" },
+    { "12. Dummy variables" = "lectures/12.-dummy-variables.md" },
+    { "13. Logistic regression basics" = "lectures/13.-logistic-regression-basics.md" },
+    { "14. Modeling exercises" = "lectures/14.-modeling-exercises.md" },
+    { "15. Regression assumptions and diagnostics" = "lectures/15.-regression-assumptions-diagnostics.md" },
   ]},
 ]
 
@@ -131,7 +131,7 @@ enabled = true
 default_view = "by_page"
 page_view_label = "Pages"
 exclude_paths = []
-order = ["modules"]
+order = ["lectures"]
 
 ## Slide mode
 [project.extra.knotis.slides]

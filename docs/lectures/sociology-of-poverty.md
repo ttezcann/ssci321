@@ -3,19 +3,13 @@ title: "Sociology of poverty"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [Poverty map :lucide-download:](https://docs.google.com/document/d/1joZ4Gz48-JunzT-m0Pb4KzMCXpiNcVmf/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
-## Sample assignment  { data-search-exclude data-readaloud-exclude }
+### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - No sample.
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[Doob, Christopher Bates. 2019. “American Poverty: The Dream Turned Nightmare.” in Social inequality and social stratification in U.S. society. New York: Routledge.](https://drive.google.com/open?id=1r2M589VSpNvzbyjjU9cIZdoYFOoPIjpA&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }
@@ -84,7 +78,7 @@ tags:
         - Source: HHS Poverty Guidelines, Federal Register References, and Statistica
 
 - **Table. [[Poverty rate]] using the official poverty measure: 2023 to 2024**
-    - ![Chart compares 2024 poverty rates across demographic and socioeconomic groups and shows the percentage-point change from 2023. Overall, 10.6% of people were in poverty in 2024, down 0.4 percentage points. Rates were higher for children under 18 (14.3%), Black people (18.4%), American Indian and Alaska Native people (19.3%), Hispanic people (15.0%), people without a high school diploma (23.1%), and people who did not work (28.2%). The lowest rates shown include people who worked full-time year-round (1.8%), people with a bachelor’s degree or higher (4.1%), and people in married-couple families (4.6%). Filled orange circles indicate statistically significant changes from 2023; open circles indicate changes that were not statistically significant.](../assets/modules/sociology-of-poverty/poverty-stats.png)
+    - ![Chart compares 2024 poverty rates across demographic and socioeconomic groups and shows the percentage-point change from 2023. Overall, 10.6% of people were in poverty in 2024, down 0.4 percentage points. Rates were higher for children under 18 (14.3%), Black people (18.4%), American Indian and Alaska Native people (19.3%), Hispanic people (15.0%), people without a high school diploma (23.1%), and people who did not work (28.2%). The lowest rates shown include people who worked full-time year-round (1.8%), people with a bachelor’s degree or higher (4.1%), and people in married-couple families (4.6%). Filled orange circles indicate statistically significant changes from 2023; open circles indicate changes that were not statistically significant.](../assets/lectures/sociology-of-poverty/poverty-stats.png)
         - Source: Poverty in the United States: 2024 Current Population Reports. Census.
 <!-- slide-break -->
 

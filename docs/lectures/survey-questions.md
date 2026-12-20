@@ -3,19 +3,13 @@ title: "Survey questions"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [Crafting questions :lucide-download:](https://docs.google.com/document/d/1YmvUtPBtZB2GO9uz6OrbmSgBk7MCHs1f/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
-## Sample assignment  { data-search-exclude data-readaloud-exclude }
+### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - [Sample Crafting questions :lucide-download:](https://docs.google.com/document/d/1gc-01i9w6ASxrA5BAn6vkOcqs32jewZL/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[Fink, Arlene. 2017. “The Survey Form: Questions, Scales, and Appearance.” Pp. 35–66 in How to conduct surveys: A step-by-step guide. Los Angeles: Sage.](https://drive.google.com/open?id=1vaOXzMw4dzGbw0_el9kW3Z59GW0rw-RC&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }
@@ -182,4 +176,4 @@ tags:
     - Some second-generation respondents said "work" because they were explaining why their parents migrated.
         - But they should have selected "My parents brought me as a child."
 - This shows how "Other" can create confusion.
-    - ![Alt text](../assets/modules/survey-questions/other.png)
+    - ![Alt text](../assets/lectures/survey-questions/other.png)

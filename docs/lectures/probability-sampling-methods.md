@@ -3,20 +3,14 @@ title: "Probability sampling methods"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [Representative research design  :lucide-download:](https://docs.google.com/document/d/1Y9jad-qKYEj5UfkFIK6G_j_7CxToU2CH/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
-## Sample assignment  { data-search-exclude data-readaloud-exclude }
+### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - [Sample Representative research design  :lucide-download:](https://docs.google.com/document/d/1Y7pZtFJBCoT6dCA2x2Q__VXve1mF4Ima/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - [Sample Sample size and budget  :lucide-download:](https://docs.google.com/spreadsheets/d/1Y8drJM1KHFE_gFcvsHa2qm0sgCRqZd00/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[Lohr, Sharon L. 2009. “Coverage and Sampling.” Pp. 97–112 in International handbook of survey methodology, edited by E. D. de Leeuw, J. J. Hox, D. A. Dillman, and Edith Desirée de Leeuw. New York, NY: Psychology Press.](https://drive.google.com/open?id=1Lx_YB7p8_9n57T_tqmvOj_FON6Yl5Bwx&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }
@@ -70,7 +64,7 @@ tags:
 ## [[Systematic random sampling]]
 - Systematic random sampling is same as simple random sampling, except:
     - Choosing individuals from a random starting point, and choosing every nth individual (e.g., every 3rd individual).
-        - ![A row of twelve numbered person icons labeled 1 through 12 is shown across the top. Four of these—numbers 2, 5, 8, and 11—are highlighted with boxes. Curved arrows point downward from the highlighted individuals to a smaller row below, which shows only the four selected person icons labeled 2, 5, 8, and 11, illustrating a selection or sampling of specific individuals from a larger group.](../assets/modules/probability-sampling-methods/systematic-sampling.png){width="600"}
+        - ![A row of twelve numbered person icons labeled 1 through 12 is shown across the top. Four of these—numbers 2, 5, 8, and 11—are highlighted with boxes. Curved arrows point downward from the highlighted individuals to a smaller row below, which shows only the four selected person icons labeled 2, 5, 8, and 11, illustrating a selection or sampling of specific individuals from a larger group.](../assets/lectures/probability-sampling-methods/systematic-sampling.png){width="600"}
 - There are **five steps** in selecting a systematic random sample:
     1. Determine population size (e.g. 100).
     2. Determine sample size required (e.g. 20). 
@@ -150,7 +144,7 @@ tags:
           | 3     | Households within selected blocks      | Households              |
           | 4     | Individuals within selected households | Individuals             |
     - The image (from De Vaus, 2014) illustrates this progression: city → districts → blocks → households → individuals.
-        - ![A](../assets/modules/probability-sampling-methods/multistage.png){width="600"}
+        - ![A](../assets/lectures/probability-sampling-methods/multistage.png){width="600"}
 
 <!-- slide-break -->
 # [[Factors affecting sampling]]

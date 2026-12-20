@@ -3,19 +3,13 @@ title: "Concepts and indicators"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [Creating indicators :lucide-download:](https://docs.google.com/document/d/1f9TGx7B1UtOI1vOk7pEapJN5PdzTxe5U/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
-## Sample assignment  { data-search-exclude data-readaloud-exclude }
+### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - [Sample Creating indicators :lucide-download:](https://docs.google.com/document/d/1wEjEgHB0MxprCz9b3tfgzAqxJeheDdCH/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[De Vaus, D. A. 2014. “Concepts and Indicators.” Pp. 41–54 in Surveys in social research, Social research today. Abingdon, Oxon: Routledge.](https://drive.google.com/open?id=1ggDibpICdeFnltrH056aHAIKze7wT4-j&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }

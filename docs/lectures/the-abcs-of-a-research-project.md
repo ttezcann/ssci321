@@ -3,19 +3,13 @@ title: "The ABC’s of a research project"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [Variable composition :lucide-download:](https://docs.google.com/document/d/1s_EYpub23bto-wPLykkY-W7BLNj8sfJ2/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
-## Sample assignment  { data-search-exclude data-readaloud-exclude }
+### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - [Sample Variable composition :lucide-download:](https://docs.google.com/document/d/1QXUYfbbFkgYnY1_Jj93E3JcxCKZsmxGY?rtpof=true&usp=drive_fs){ .md-button .md-button--primary target="_blank" rel="noopener" }
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[Balnaves, Mark, and Peter Caputi. 2001. “Defining the Inquiry.” Pp. 33–62 in Introduction to quantitative research methods: An investigative approach. London: Sage.](https://drive.google.com/open?id=1xHIVakPkwJSDwpoU-wzwrW8dTZr115JR&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }
@@ -101,12 +95,12 @@ tags:
 <!-- slide-break -->
 ### Variables in [[primary data]]: Example
 - **(1)** You interviewed ([[qualitative research]]) 20 people with the questions you prepared.
-- **Data**:
-    - !!! quote "Interview 4 (transcription)"
-        - **You:** …So, you mentioned earlier that you scroll on your phone in bed while trying to fall asleep?
-        - **Respondent 4:** Yeah, I know, it’s pointless. I do it every single night. It’s funny…I don’t remember a single thing I read or watch, but somehow it takes up two hours. Then I just feel so exhausted in the morning.
-        - **You:** Aside from being tired, have you noticed social media affecting your life in any other way?
-        - **Respondent 4:** I can’t concentrate on anything. I can’t even sit through a video longer than two minutes anymore…
+    - **Data**:
+        - !!! quote "Interview 4 (transcription)"
+            - **You:** …So, you mentioned earlier that you scroll on your phone in bed while trying to fall asleep?
+            - **Respondent 4:** Yeah, I know, it’s pointless. I do it every single night. It’s funny…I don’t remember a single thing I read or watch, but somehow it takes up two hours. Then I just feel so exhausted in the morning.
+            - **You:** Aside from being tired, have you noticed social media affecting your life in any other way?
+            - **Respondent 4:** I can’t concentrate on anything. I can’t even sit through a video longer than two minutes anymore…
 - **(2)** You surveyed ([[quantitative research]]) 300 people with the questions you prepared.
     - **Data**:
         - !!! quote "Survey"
@@ -127,7 +121,8 @@ tags:
         - You obtain this through existing surveys, data archives, government records, or posts from social media platforms (e.g., Reddit, YouTube).
 - !!! note "The limits of secondary data"
     - Can we study the link between any variables we want using secondary data?
-        - No!…
+        - ??? tip "Show the answer"
+            - **No!**
 - If you want to study “How frequency of social media use affects attention span,” using secondary data, then,
     - The existing data must already contain information regarding “the frequency of social media use” and “attention span.”
         - You must work with what is available.
@@ -138,12 +133,12 @@ tags:
     - Instead, the data itself guided you to a new potential study: “How quitting social media affects attention span.”
     - **Data**:
         - !!! quote "Reddit"
-            - ![Alt text](../assets/modules/the-abcs-of-a-research-project/secondary-data-reddit.png)
+            - ![Alt text](../assets/lectures/the-abcs-of-a-research-project/secondary-data-reddit.png)
 - **(2)** You downloaded an existing survey dataset (quantitative research) collected from 4,394 people. Although the survey included a question about “the frequency of social media use,” it lacked a question about “attention span.”
     - Consequently, you decided to investigate a different potential relationship: “How the frequency of social media use affects political interest.”
     - **Data**:
         - !!! quote "Existing survey"
-            - ![Alt text](../assets/modules/the-abcs-of-a-research-project/secondary-data-survey.png)
+            - ![Alt text](../assets/lectures/the-abcs-of-a-research-project/secondary-data-survey.png)
                 - |   id | Q7 | Q12 |
                   | ---: | -: | --: |
                   |    1 |  1 |   1 |
@@ -156,7 +151,8 @@ tags:
 ## The feasibility of variables in [[empirical social research]]
 - !!! note "The limits of secondary data"
     - Did you just propose a topic, “How frequency of social media use affects attention span” out of nowhere, simply because you wanted to study it?
-        - No!...
+        - ??? tip "Show the answer"
+            - **No!**
 - You started with an initial broad interest, such as “attention span”
     - You, then read the literature (what others studied before, what others found, proposed theories, and suggestions for future research)
         - You learned that the frequency of social media use appears to be a potential cause.
@@ -254,10 +250,10 @@ tags:
         F3 --> OV
     ```
         - **Outcome variable**: Return migration
-        - **Factor variable 1**: Ethnic identification
-        - **Factor variable 2**: Contact level with natives
-        - **Factor variable 3**: Discrimination
-        - **Research question**: To what extent do ethnic identification, contact level with natives, and discrimination influence return migration?
+            - **Factor variable 1**: Ethnic identification
+            - **Factor variable 2**: Contact level with natives
+            - **Factor variable 3**: Discrimination
+                - **Research question**: To what extent do ethnic identification, contact level with natives, and discrimination influence return migration?
 
 <!-- slide-break -->
 ## Hypotheses
@@ -276,13 +272,13 @@ tags:
             F3 -->|increases| OV
         ```
         - **Outcome variable**: Return migration
-        - **Factor variable 1**: Ethnic identification
-            - **Hypothesis 1**: I expect to find that *ethnic identification* (factor variable 1) increases *return migration* (outcome variable).
-        - **Factor variable 2**: Contact level with natives
-            - **Hypothesis 2**: I expect to find that *contact level with natives* (factor variable 2) decreases *return migration* (outcome variable).
-        - **Factor variable 3**: Discrimination
-            - I expect to find that *discrimination* (factor variable 3) increases *return migration *(outcome variable).
-        - **Research question**: To what extent do *ethnic identification* (factor variable 1), *contact level with natives* (factor variable 2), and *discrimination* (factor variable 3) influence return migration (outcome variable)?
+            - **Factor variable 1**: Ethnic identification
+                - **Hypothesis 1**: I expect to find that *ethnic identification* (factor variable 1) increases *return migration* (outcome variable).
+            - **Factor variable 2**: Contact level with natives
+                - **Hypothesis 2**: I expect to find that *contact level with natives* (factor variable 2) decreases *return migration* (outcome variable).
+            - **Factor variable 3**: Discrimination
+                - **Hypothesis 3**: I expect to find that *discrimination* (factor variable 3) increases *return migration *(outcome variable).
+                    - **Research question**: To what extent do *ethnic identification* (factor variable 1), *contact level with natives* (factor variable 2), and *discrimination* (factor variable 3) influence return migration (outcome variable)?
 
 <!-- slide-break -->
 ## [[Hypotheses]], [[variable|variables]] and direction

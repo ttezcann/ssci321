@@ -3,19 +3,13 @@ title: "Research ethics"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [IRB vs researchers :lucide-download:](https://docs.google.com/document/d/1hEA9hieRx9qY_Mw-cINXhtHDTQoxx5ft/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
-## Sample assignment  { data-search-exclude data-readaloud-exclude }
+### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - No sample
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[National Research Council. 2010. “Basic Concepts.” Pp. 23–53 in Protecting participants and facilitating social and behavioral sciences research. Washington, D.C: National Academies Press.](https://drive.google.com/open?id=1GXJKrdLwtPPR-hyWVjLPrQbhwhaPegOF&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }
@@ -148,7 +142,7 @@ tags:
 ## [[Faking surveys]]: Surveyors in the field
 - Even in the most professional surveys, there exists the potential for some surveyors to fabricate surveys or not follow appropriate procedures.
 - This dishonesty distorts findings and undermines the validity and reliability of survey results.
-    - ![Alt text](../assets/modules/research-ethics/soep.png)
+    - ![Alt text](../assets/lectures/research-ethics/soep.png)
         - In the SOEP survey (which is considered one of the most reputable research), one interviewer did not follow the required procedures, affecting about **6% of interviews**.
         - The research team investigated the problem, contacted participants again to verify interviews, and revised the dataset.
         - Some cases can be detected through careful checks like how SOEP team does, but not all fake or improper interviews will necessarily be discovered.
@@ -169,14 +163,14 @@ tags:
     - [A highly influential 2012 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3458378){: target="_blank" rel="noopener" } claimed that people were more honest when they signed an honesty statement before reporting information rather than after.
     - Years later, [other researchers](https://datacolada.org/98){: target="_blank" rel="noopener" } examined the publicly available data and found patterns that did not look like real human data.
         - Some values appeared to have been randomly generated, and parts of the dataset appeared to have been duplicated and slightly changed.
-            - ![Alt text](../assets/modules/research-ethics/faking-data.png)
+            - ![Alt text](../assets/lectures/research-ethics/faking-data.png)
 <!-- slide-break -->
 ### Selectively reporting results
 - Researchers do not have to invent numbers to misrepresent a study. They can also leave out information that changes how we understand the results.
 - A [2021 study](https://www.sciencedirect.com/science/article/pii/S0147176721000468){: target="_blank" rel="noopener" } examined whether virtual reality could improve intercultural competence.
     - The published article left out an additional group from the original study.
     - After an investigation, it was found that the lead researcher was responsible for omitting that group, and the journal retracted the article in 2023.
-        - ![Alt text](../assets/modules/research-ethics/retracted.png)
+        - ![Alt text](../assets/lectures/research-ethics/retracted.png)
 <!-- slide-break -->
 ## [[Private funders]]
 - Research is often funded by governments, universities, foundations, and private companies.
@@ -185,6 +179,6 @@ tags:
         - Some of this research was then used in the media and in Uber's lobbying efforts to influence public policy.
         - The problem is especially serious when readers are not clearly told who funded the research or what relationship the researcher has with the company.
             - One report by a French academic, who asked for a €100,000 consultancy fee, was cited in a 2016 Financial Times report as evidence that Uber was a “route out of the French banlieues”, delighting Uber executives.
-                - ![Alt text](../assets/modules/research-ethics/uber.png)
+                - ![Alt text](../assets/lectures/research-ethics/uber.png)
 <!-- slide-break -->
 

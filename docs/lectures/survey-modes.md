@@ -3,19 +3,13 @@ title: "Survey modes"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [Face to face surveying :lucide-download:](https://docs.google.com/document/d/1ZcPxNfYU9xirNoAyqRw5-vbK-IdAc4_h/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
 ### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - [Sample: Face to face surveying :lucide-download:](https://docs.google.com/document/d/1wgrzLgemDZpKtcCdwuEPJS31L6gXifyA/edit){ .md-button .md-button--primary target="_blank" rel="noopener" }
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[Czaja, Ronald, and Johnny Blair. 2006. “Selecting the Method of Data Collection.” Pp. 33–58 in Designing surveys: A guide to decisions and procedures. Thousand Oaks: Pine Forge Press.](https://drive.google.com/open?id=1O1q1s-oPDDUWuZcu6F_dbL_kcCG22gkq&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }

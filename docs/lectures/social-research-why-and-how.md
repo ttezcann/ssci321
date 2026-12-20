@@ -3,19 +3,13 @@ title: "Social research: why and how"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [Research design :lucide-download:](https://docs.google.com/document/d/1G6xKvrmKrO59mOIFavUM3LlbCGYhFYL8/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
-## Sample assignment  { data-search-exclude data-readaloud-exclude }
+### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - [Sample Research design :lucide-download:](https://docs.google.com/document/d/1wq3FIHzkd3IqBoyY2XNOjCABMKhjGcdz/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[Jaccard, James, and Jacob Jacoby. 2010. “Science as an Approach to Understanding.” Pp. 22–36 in Theory construction and model-building skills: A practical guide for social scientists. New York: Guilford Press.](https://drive.google.com/open?id=19Fi6jtAxpD6k7kuT7MLS1V8cktdJlIv0&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }
@@ -28,7 +22,6 @@ tags:
     4. Hypotheses,
     5. Data
     6. Data analysis
-
 
 <!-- slide-break -->
 # What is [[social research]]?
@@ -130,7 +123,7 @@ tags:
     - A research question is what the research attempts to answer.
     - It must actually be a question. It ends with a question mark.
 - “I am interested in student belonging” is a topic.
-    - “What roles do friendship networks, coursework load, and attendance play in a stronger sense of belonging among first-year CSUMB students?” is a research question.
+    - “What roles do friendship networks, coursework load, and attendance play in a stronger sense of belonging among first-year college students?” is a research question.
 - Poor or missing research questions produce unfocused data collection.
 
 <!-- slide-break -->

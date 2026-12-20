@@ -3,19 +3,13 @@ title: "Introduction to survey methodology"
 tags:
   - Lecture
 ---
-# Module items  { data-search-exclude }
+# Lecture items  { data-search-exclude }
 ## Assignment  { data-search-exclude data-readaloud-exclude }
 - [Designing a national survey :lucide-download:](https://docs.google.com/document/d/1X75OQNw3H_CKuFwxjPq-oUbvaDlhDvV0/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
     - See: [[How to submit an assignment]]
 
 ### Sample assignment  { data-search-exclude data-readaloud-exclude }
 - [Sample Designing a national survey :lucide-download:](https://docs.google.com/document/d/1X3optMwIsyx99DFdd5CCLMOLkBe7Mi2D/edit?usp=sharing&ouid=100179871492576617561&rtpof=true&sd=true){ .md-button .md-button--primary target="_blank" rel="noopener" }
-
-## Reading  { data-search-exclude data-readaloud-exclude }
-<div class="grid cards" markdown>
-:lucide-book-open:  
-[Groves, Robert M., Floyd J. Fowler, Mick Couper, James M. Lepkowski, Eleanor Singer, and Roger Tourangeau. 2011. “An Introduction to Survey Methodology.” Pp. 1–37 in Survey Methodology. Somerset: Wiley.](https://drive.google.com/open?id=1510IpLWgcbCgxcepDlrgHxT0L_GpWEUe&usp=drive_fs){target="_blank" rel="noopener"}
-</div>
 
 <!-- slide-break -->
 ## Learning outcomes { data-search-exclude }
